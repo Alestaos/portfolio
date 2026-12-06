@@ -297,7 +297,7 @@ order values before then unless Stuart asks.
 ## Results page (2026-10-03)
 
 - `/results` (`src/pages/results.astro`) is driven by `src/data/results.ts` and grouped by
-  employer, newest first: Beara Beara (Apr–Sep 2026), Flemings (2025), then Mersus (Jan–Apr
+  employer, newest first: Beara Beara (Apr–Oct 2026), Flemings (2025), then Mersus (Jan–Apr
   2025). "Results" is in the nav (`src/config.ts`). Sections with 4 tiles use a 4-column row;
   everything else uses 3 columns.
 - Sources: Beara's "Actions and Results 29 Sep 2026" and "Master Work & Evidence Record"
@@ -313,6 +313,13 @@ order values before then unless Stuart asks.
   - Leave out figures the source docs mark as not attributable, and leave out negative or
     diagnostic figures.
 - From the Beara docx files, use **only** the marketing results sections.
+- **Updated 2026-12-06** from `OneDriveWorkBeara BearaStuart_Beara_Beara_April_October_2026.pptx` (dated 8 Oct,
+  newer than the 29 Sep docx): added organic search clicks (+18%), Crossbody category clicks (+48%),
+  GBP views YoY (+44%), and a Paid media section (Google Search 1,175 clicks replacing the older
+  534-click tile; Iris Meta 5,964 link clicks, with the creative credited to the wider team; Pinterest
+  cost per Pin click −70%). Left out: all spend, CPC and revenue amounts, the falling CTR and position,
+  GA4 Jul–Sep purchases/revenue (negative), the LinkedIn and AI-assistant figures (caveated windows),
+  and small-base Merchant Center/TikTok snapshots. Meta totals were avoided because they include Meet Tommy.
 - Case-study `results` frontmatter has been added to Elf on the Shelf, Check It Fits, Mersus
   Organic Social and Jordan Murphy. Writing pages with results get an "All results →" button.
   Keep each entry's `results` in sync with the tiles in `results.ts` that link to it.

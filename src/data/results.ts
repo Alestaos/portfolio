@@ -35,7 +35,7 @@ export const resultGroups: ResultGroup[] = [
     id: 'beara-beara',
     org: 'Beara Beara',
     role: 'Marketing Executive',
-    period: 'April – September 2026',
+    period: 'April – October 2026',
     sections: [
       {
         title: 'Website & e-commerce',
@@ -43,7 +43,7 @@ export const resultGroups: ResultGroup[] = [
           {
             value: '+87%',
             label: 'Online revenue',
-            context: '16–30 Sep 2026 vs the previous fortnight, GA4',
+            context: '16–30 Sep 2026 vs the previous fortnight, GA4; purchasers up 25%',
           },
           {
             value: '+84%',
@@ -60,10 +60,20 @@ export const resultGroups: ResultGroup[] = [
             label: 'Engaged sessions',
             context: 'Jul–Sep 2026 vs prior period',
           },
+          {
+            value: '+18%',
+            label: 'Organic search clicks',
+            context: '3 months to 8 Oct 2026 vs the previous 3 months; impressions up 29% (Search Console)',
+          },
+          {
+            value: '+48%',
+            label: 'Organic clicks to the Crossbody category',
+            context: 'Same comparison; Backpacks +35%, Womens +18%, Handbags +17%',
+          },
         ],
       },
       {
-        title: 'Email, search & social',
+        title: 'Email, local & social',
         stats: [
           {
             value: '45%',
@@ -76,14 +86,14 @@ export const resultGroups: ResultGroup[] = [
             context: 'vs a 3.53% peer median; revenue per recipient also above median',
           },
           {
-            value: '4.04%',
-            label: 'Google Search ads click-through rate',
-            context: '534 clicks from 13,216 impressions, 16–28 Sep 2026',
-          },
-          {
             value: '15.8K',
             label: 'Google Business Profile views',
             context: '664 website clicks and 1,352 interactions, Apr–Sep 2026',
+          },
+          {
+            value: '+44%',
+            label: 'Google Business Profile views, year on year',
+            context: 'Sep 2026 vs Sep 2025; Aug up 39%',
           },
           {
             value: '+62%',
@@ -94,6 +104,26 @@ export const resultGroups: ResultGroup[] = [
             value: '50K',
             label: 'Monthly Pinterest impressions',
             context: 'Organic only, 30 days to 9 Sep 2026; 1.56K engagements',
+          },
+        ],
+      },
+      {
+        title: 'Paid media',
+        stats: [
+          {
+            value: '1,175',
+            label: 'Google Search ad clicks',
+            context: '4.00% click-through rate from 29,401 impressions, 15 Sep–8 Oct 2026',
+          },
+          {
+            value: '5,964',
+            label: 'Meta link clicks for the Iris launch',
+            context: 'Traffic campaign I delivered, with creative from the wider team; 5,266 landing-page views',
+          },
+          {
+            value: '−70%',
+            label: 'Pinterest cost per Pin click',
+            context: 'Day 1 to day 6 of the Iris launch, 1–6 Oct 2026; 344K impressions and 15.3K video views',
           },
         ],
       },
