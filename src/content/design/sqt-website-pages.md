@@ -1,6 +1,6 @@
 ---
 title: "SQT Training — Website Page Redevelopment"
-summary: "Four pages of sqt-training.com that I redeveloped: Accreditations, Why SQT, About Us and Our Tutors, shown as screencasts of the new builds."
+summary: "Development prototypes for four sqt-training.com pages: Accreditations, Why SQT, About Us and Our Tutors, shown as screencasts. Previews for review, not changes to the live site."
 year: 2026
 cover: ../../assets/projects/sqt-website-pages/01-why-sqt.jpg
 coverAlt: "The redeveloped Why SQT page: a dark green hero reading 'We train differently.' with 'differently' in gold italics, beside an intro paragraph, above four 'Our impact in numbers' cards for 1989, 35+ years, 135,000+ learners and a 95% achievement rate."
@@ -32,8 +32,9 @@ vimeo:
 
 ## What it is
 
-Four pages of the SQT Training website that I redeveloped in my role as Multimedia Content
-Developer. The screencasts show each page as I shared it for review.
+Development prototypes for four pages of the SQT Training website, built on a staging site in
+my role as Multimedia Content Developer and shared with the team for review. They're previews
+only, not changes to the live website. The screencasts show each page as I demonstrated it.
 
 ## The pages
 
@@ -50,6 +51,17 @@ Developer. The screencasts show each page as I shared it for review.
 
 Each page has an appearance switcher for light and dark modes, and About Us and Our Tutors also
 offer device and high-contrast settings.
+
+## Design principles
+
+The prototypes share four aims:
+
+- **Modernisation:** a refreshed, consistent visual language.
+- **Accessibility:** appearance modes, plus keyboard and motion considerations. These are
+  design intentions for review and further testing, not a claim of formal accessibility
+  certification.
+- **Interactivity:** content that's easier to explore.
+- **Responsiveness:** layouts adapted for different screen sizes.
 
 ## Related
 
