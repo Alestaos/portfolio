@@ -13,6 +13,10 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Animatics live** (2026-12-06): Project Veilwake and Feeding the Lions merged from
+  `post/project-veilwake` and set live at Stuart's request, before marking. Their copy is still
+  Claude's draft from the storyboards (not yet rewritten in Stuart's voice), and the "What I
+  learned" sections were left out until Stuart writes them.
 - **Bouncing Balls** (2026-12-06): `games/blender-bouncing-balls`, Blender CA2 (COMPC9065), live like
   the still life (grading status not confirmed). Copy is from Stuart's Development Diary in the
   CA2 OneDrive folder. Cover is the render still, the movie is the final EEVEE render
