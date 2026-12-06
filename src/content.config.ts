@@ -23,6 +23,17 @@ const common = ({ image }: { image: () => any }) => ({
   audio: z
     .array(z.object({ src: z.string(), title: z.string(), caption: z.string().optional() }))
     .default([]),
+  /** Vimeo videos, embedded with Do Not Track. `hash` is the private-link key after the id. */
+  vimeo: z
+    .array(
+      z.object({
+        id: z.string(),
+        hash: z.string().optional(),
+        title: z.string(),
+        caption: z.string().optional(),
+      }),
+    )
+    .default([]),
   /** Self-hosted clips. `src` is a path under public/, e.g. "/videos/foo/clip.mp4". */
   videos: z
     .array(

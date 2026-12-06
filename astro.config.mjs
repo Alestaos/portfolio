@@ -29,8 +29,8 @@ export default defineConfig({
         "img-src 'self' data:",
         "font-src 'self'",
         "connect-src 'self'",
-        // itch.io widgets and privacy-mode YouTube for game trailers.
-        'frame-src https://itch.io https://*.itch.io https://www.youtube-nocookie.com',
+        // itch.io widgets, privacy-mode YouTube for game trailers, and Vimeo for screencasts.
+        'frame-src https://itch.io https://*.itch.io https://www.youtube-nocookie.com https://player.vimeo.com',
         "base-uri 'self'",
         // Contact form posts to Web3Forms, which emails the message on.
         "form-action 'self' https://api.web3forms.com",

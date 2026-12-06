@@ -27,7 +27,9 @@ const discipline = disciplines[collection];
 const { title, summary, cover, coverAlt, tags } = entry.data;
 const gallery = 'gallery' in entry.data ? entry.data.gallery : [];
 const videos = 'videos' in entry.data ? entry.data.videos : [];
-const { audio } = entry.data;
+const { audio, vimeo } = entry.data;
+const vimeoSrc = (clip: { id: string; hash?: string }) =>
+  `https://player.vimeo.com/video/${clip.id}?${clip.hash ? `h=${clip.hash}&` : ''}dnt=1&title=0&byline=0&portrait=0`;
 
 // Archive originals are shown at their real size, never cropped or upscaled,
 // so the 2000s pixels look the way they did.
@@ -138,6 +140,32 @@ const nativeWidths = (img: { width: number }, sizes: number[]) => [
     <div class="prose mt-14 max-w-none" data-reveal>
       <slot />
     </div>
+
+    {
+      vimeo.length > 0 && (
+        <section class="mt-20" aria-label="Screencasts">
+          <div class="grid gap-10" data-stagger>
+            {vimeo.map((clip) => (
+              <figure data-reveal>
+                <div class="glass aspect-video overflow-hidden rounded-2xl">
+                  <iframe
+                    src={vimeoSrc(clip)}
+                    title={clip.title}
+                    allow="fullscreen; picture-in-picture"
+                    loading="lazy"
+                    class="h-full w-full"
+                  />
+                </div>
+                <figcaption class="mt-3 text-sm text-(--color-faint)">
+                  <span class="text-(--color-fg)">{clip.title}</span>
+                  {clip.caption && <> · {clip.caption}</>}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )
+    }
 
     {
       audio.length > 0 && (

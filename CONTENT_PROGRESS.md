@@ -13,6 +13,13 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **SQT website pages** (2026-12-06): `design/sqt-website-pages` embeds Stuart's four Vimeo
+  screencasts (Accreditations, Why SQT, About Us, Our Tutors) through a new `vimeo` field
+  (player.vimeo.com added to the CSP frame-src, Do Not Track on). The cover is the Why SQT video
+  thumbnail. The Insights screencast sits in a Vimeo review folder and can't be embedded, but
+  Insights already has its own concept entry. Copy describes only what's visible in the
+  thumbnails. Open: are these pages live on sqt-training.com yet or still in review, and is SQT
+  happy for them to be public? (The About Us frame shows "0+ Learners trained" mid-count.)
 - **Potion Panic drafts** (2026-12-06): `games/potion-panic-alpha` and `games/potion-panic-beta`,
   both `draft: true` with placeholder covers and a to-do checklist each. They're reminders only,
   so build them out after the Beta is submitted (8 Dec 2026).
