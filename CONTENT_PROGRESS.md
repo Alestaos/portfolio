@@ -13,6 +13,17 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Suno songs** (2026-12-06): four new entries with a self-hosted `audio` list (new field on
+  every collection, rendered as a "Tracks" section in `CaseStudy.astro`; MP3s in `public/audio/`).
+  Marketing: `flemings-pocket-money-paradise` (links the Flemings TikTok) and
+  `supervalu-valentines-day-all-the-way` (played in-store; never name the town). Games:
+  `born-to-fly` and `wisdom-of-the-ancients`, with a new `concept` status and `engine` now
+  optional. Covers are the art embedded in each MP3 (360px, so mounted as a sleeve on a blurred
+  backdrop). Lyrics credit, as Stuart gave it: lyrics and story by Stuart, restructured for Suno
+  by ChatGPT, music by Suno. Open: who made the cover art (it looks AI-generated: Suno's own, or
+  something else?), whether the BGM tracks have lyrics or are instrumental, and whether Stuart
+  wants a line on each game's premise. Nothing here was listened to; copy describes only what
+  Stuart stated.
 - **Beara Beara print batch** (2026-10-28): four entries from `D:\Final Brochures\`, all
   printed professionally for outreach and brand collaborations. Design:
   `beara-beara-brand-brochure` (12-page A5, Photoshop, from `Images\A5 BB\1–12.png`, order -1).

@@ -19,6 +19,10 @@ const common = ({ image }: { image: () => any }) => ({
   draft: z.boolean().default(false),
   /** Lower sorts first within a year. */
   order: z.number().default(0),
+  /** Self-hosted tracks. `src` is a path under public/, e.g. "/audio/foo/track.mp3". */
+  audio: z
+    .array(z.object({ src: z.string(), title: z.string(), caption: z.string().optional() }))
+    .default([]),
 });
 
 const design = defineCollection({
@@ -61,10 +65,11 @@ const games = defineCollection({
     z.object({
       ...common(ctx),
       role: z.string(),
-      engine: z.string(),
+      /** Left out for concepts that haven't picked an engine yet. */
+      engine: z.string().optional(),
       platforms: z.array(z.string()).default([]),
       teamSize: z.number().int().positive().optional(),
-      status: z.enum(['prototype', 'in-development', 'released', 'archived']).default('in-development'),
+      status: z.enum(['concept', 'prototype', 'in-development', 'released', 'archived']).default('in-development'),
       /** Playable build. The grid badges entries that have one. */
       itchUrl: z.url().optional(),
       sourceUrl: z.url().optional(),

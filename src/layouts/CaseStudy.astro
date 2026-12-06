@@ -27,6 +27,7 @@ const discipline = disciplines[collection];
 const { title, summary, cover, coverAlt, tags } = entry.data;
 const gallery = 'gallery' in entry.data ? entry.data.gallery : [];
 const videos = 'videos' in entry.data ? entry.data.videos : [];
+const { audio } = entry.data;
 
 // Archive originals are shown at their real size, never cropped or upscaled,
 // so the 2000s pixels look the way they did.
@@ -137,6 +138,26 @@ const nativeWidths = (img: { width: number }, sizes: number[]) => [
     <div class="prose mt-14 max-w-none" data-reveal>
       <slot />
     </div>
+
+    {
+      audio.length > 0 && (
+        <section class="mt-20" aria-label="Tracks">
+          <ol class="grid gap-5" data-stagger>
+            {audio.map((track) => (
+              <li class="glass rounded-2xl px-5 py-5 sm:px-6" data-reveal>
+                <p class="text-base font-medium text-(--color-fg)">{track.title}</p>
+                {track.caption && (
+                  <p class="mt-1.5 text-sm text-(--color-faint)">{track.caption}</p>
+                )}
+                <audio src={track.src} controls preload="metadata" class="mt-4 w-full">
+                  <a href={track.src}>Download {track.title} (MP3)</a>
+                </audio>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )
+    }
 
     {
       videos.length > 0 && (

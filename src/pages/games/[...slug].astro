@@ -16,6 +16,7 @@ const { role, engine, year, platforms, teamSize, status, course, itchUrl, source
   entry.data;
 
 const statusLabel = {
+  concept: 'Concept',
   prototype: 'Prototype',
   'in-development': 'In development',
   released: 'Released',
@@ -24,7 +25,7 @@ const statusLabel = {
 
 const meta = [
   { label: 'Role', value: role },
-  { label: 'Engine', value: engine },
+  ...(engine ? [{ label: 'Engine', value: engine }] : []),
   { label: 'Year', value: String(year) },
   { label: 'Status', value: statusLabel },
   ...(platforms.length ? [{ label: 'Platforms', value: platforms.join(', ') }] : []),
