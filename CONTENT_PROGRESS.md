@@ -31,7 +31,9 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   (44 MB) to Blob for headroom.
   The Christmas event is "An Evening **of** Christmas" (on-screen hashtag and the Results tile; Wix said "for").
   Some footage shows the store's own town branding on screen (logo, web address); copy never names the town.
-  Assumed: Stuart shot and edited the SuperValu videos; Santa Day ran on Instagram (SnapInsta downloads).
+  Confirmed by Stuart: he shot and edited the SuperValu videos; Santa Day ran on Instagram; the
+  44,854-view SuperValu video is Sean's brown bread (now first in its post). The town name in on-screen
+  branding is fine (the stores used several trading names); only Stuart's own copy leaves it out.
 - **SQT prototypes, playable** (2026-12-06): the combined e-learning entry is now three Games
   posts: `sqt-interview-practice`, `sqt-clause-detective` and `sqt-lesson-6-clause-6` (newest
   first, orders -3 to -1), each with screenshots captured in Edge via puppeteer-core.

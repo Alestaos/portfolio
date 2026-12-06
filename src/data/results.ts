@@ -190,7 +190,7 @@ export const resultGroups: ResultGroup[] = [
           },
           {
             value: '44,854',
-            label: 'Organic views, SuperValu bakery video',
+            label: 'Organic views, SuperValu brown bread video',
             context: '528 engagements and 131 new followers, no paid spend',
             href: '/writing/supervalu-social-videos',
           },

@@ -7,12 +7,15 @@ coverAlt: "Three vertical video stills side by side: a Baileys bottle for a Chri
 client: "SuperValu"
 role: "Social Media Content Creator"
 channels: ["TikTok","Facebook"]
-results: ["44,854 organic views on one bakery video","528 engagements and 131 new followers, no paid spend"]
+results: ["44,854 organic views on Sean's brown bread video","528 engagements and 131 new followers, no paid spend"]
 tags: ["Video","Short-form","Social media","Retail","Grocery"]
 featured: false
 order: 1
 draft: false
 videos:
+  - src: https://alestaosmedia.blob.core.windows.net/videos/supervalu-social-videos/06.mp4
+    poster: ../../assets/projects/supervalu-social-videos/posters/06.jpg
+    caption: "Sean's brown bread, start to finish. 44,854 organic views."
   - src: https://alestaosmedia.blob.core.windows.net/videos/supervalu-social-videos/01.mp4
     poster: ../../assets/projects/supervalu-social-videos/posters/01.jpg
     caption: "A three-day Baileys offer for Christmas."
@@ -25,9 +28,6 @@ videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/supervalu-social-videos/04.mp4
     poster: ../../assets/projects/supervalu-social-videos/posters/04.jpg
     caption: "A farmhouse cake from mix to tin."
-  - src: https://alestaosmedia.blob.core.windows.net/videos/supervalu-social-videos/06.mp4
-    poster: ../../assets/projects/supervalu-social-videos/posters/06.jpg
-    caption: "Sean's brown bread, start to finish."
   - src: https://alestaosmedia.blob.core.windows.net/videos/supervalu-social-videos/07.mp4
     poster: ../../assets/projects/supervalu-social-videos/posters/07.jpg
     caption: "Icing a Mother's Day cake."
@@ -64,5 +64,5 @@ for a local SuperValu store, from October 2025 to April 2026. I shot and edited 
 
 ## Results
 
-One of the bakery videos reached **44,854 organic views**, with 528 engagements and 131 new
+The video of Sean's brown bread reached **44,854 organic views**, with 528 engagements and 131 new
 followers, and no paid spend.
