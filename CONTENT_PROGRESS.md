@@ -13,6 +13,25 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Video batch on Azure Blob** (2026-12-06): 8 new Marketing posts with 57 videos:
+  `supervalu-social-videos` (12), `toymaster-kimmon-takeover` (4), `toymaster-social-videos` (4),
+  `toymaster-santa-day` (5), `marks-and-spencer-athlone` (7 + the school uniform flyer),
+  `mersus-video-content` (2), `flemings-product-videos` (13) and `flemings-evening-of-christmas` (10).
+  Sources: Stuart's Downloads folders plus his old Wix pages (supervalu, project-title-4,
+  flemings-department-store-product-videos, an-evening-for-christmas). Duplicates across sources
+  were dropped by matching durations: all 8 local Toymaster clips were also on the Wix product page,
+  Rolly and Descendants already had posts, and SuperValu had 2 exact repeats plus a near-repeat.
+  **Videos now live in Azure Blob Storage**, not the repo: account `alestaosmedia` (rg-portfolio,
+  North Europe), public-read container `videos`, at `videos/<slug>/<nn>.mp4`, with a 1-year immutable
+  cache. The SWA Free plan caps the site at 250 MB and `dist` is ~210 MB, so **all new video goes to
+  Blob** (same web encode as the video policy; posters stay in `src/assets/projects/<slug>/posters/`).
+  CSP `media-src` allows the Blob host. Upload with `az storage blob upload-batch`; on Windows, strip
+  the carriage return from `az ... -o tsv` output before using a key. The Azure CLI connection to
+  management.azure.com is flaky from this machine, so retry. Optional: move the older `public/videos`
+  (44 MB) to Blob for headroom.
+  The Christmas event is "An Evening **of** Christmas" (on-screen hashtag and the Results tile; Wix said "for").
+  Some footage shows the store's own town branding on screen (logo, web address); copy never names the town.
+  Assumed: Stuart shot and edited the SuperValu videos; Santa Day ran on Instagram (SnapInsta downloads).
 - **SQT prototypes, playable** (2026-12-06): the combined e-learning entry is now three Games
   posts: `sqt-interview-practice`, `sqt-clause-detective` and `sqt-lesson-6-clause-6` (newest
   first, orders -3 to -1), each with screenshots captured in Edge via puppeteer-core.

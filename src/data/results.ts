@@ -192,11 +192,13 @@ export const resultGroups: ResultGroup[] = [
             value: '44,854',
             label: 'Organic views, SuperValu bakery video',
             context: '528 engagements and 131 new followers, no paid spend',
+            href: '/writing/supervalu-social-videos',
           },
           {
             value: '58K+',
             label: 'Views in a single day',
             context: '"An Evening of Christmas" event content, reels of 6K–21K+ each',
+            href: '/writing/flemings-evening-of-christmas',
           },
           {
             value: '22,584',

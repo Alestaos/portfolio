@@ -199,7 +199,7 @@ const nativeWidths = (img: { width: number }, sizes: number[]) => [
             </a>
             .
           </p>
-          <div class="grid gap-8 sm:grid-cols-2" data-stagger>
+          <div class:list={["grid gap-8 sm:grid-cols-2", videos.length > 4 && "lg:grid-cols-3"]} data-stagger>
             {videos.map((clip) => (
               <figure data-reveal>
                 <div class="glass overflow-hidden rounded-2xl">

@@ -29,6 +29,8 @@ export default defineConfig({
         "img-src 'self' data:",
         "font-src 'self'",
         "connect-src 'self'",
+        // Videos are served from Azure Blob Storage (too big for the Static Web Apps size cap).
+        "media-src 'self' https://alestaosmedia.blob.core.windows.net",
         // itch.io widgets, privacy-mode YouTube for game trailers, and Vimeo for screencasts.
         'frame-src https://itch.io https://*.itch.io https://www.youtube-nocookie.com https://player.vimeo.com',
         "base-uri 'self'",
