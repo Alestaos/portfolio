@@ -93,6 +93,10 @@ const games = defineCollection({
       status: z.enum(['concept', 'prototype', 'in-development', 'released', 'archived']).default('in-development'),
       /** Playable build. The grid badges entries that have one. */
       itchUrl: z.url().optional(),
+      /** A build hosted on this site, e.g. a password-protected prototype under /play/. */
+      playUrl: z.string().optional(),
+      /** Button text for playUrl. */
+      playLabel: z.string().default('Play the prototype'),
       sourceUrl: z.url().optional(),
       trailerUrl: z.url().optional(),
       /** Set for MSc coursework so it can be grouped as academic work. */

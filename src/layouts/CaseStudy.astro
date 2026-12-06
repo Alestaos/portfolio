@@ -13,6 +13,8 @@ interface LinkItem {
   label: string;
   href: string;
   primary?: boolean;
+  /** Open in a new tab even though the link is on this site. */
+  newTab?: boolean;
 }
 
 interface Props {
@@ -121,8 +123,8 @@ const nativeWidths = (img: { width: number }, sizes: number[]) => [
           {links.map((link) => (
             <a
               href={link.href}
-              target={link.href.startsWith('http') ? '_blank' : undefined}
-              rel={link.href.startsWith('http') ? 'noopener' : undefined}
+              target={link.href.startsWith('http') || link.newTab ? '_blank' : undefined}
+              rel={link.href.startsWith('http') || link.newTab ? 'noopener' : undefined}
               class:list={[
                 'rounded-full px-5 py-2.5 text-sm font-medium transition-[transform,background-color,border-color] duration-300 hover:-translate-y-0.5',
                 link.primary
@@ -130,7 +132,7 @@ const nativeWidths = (img: { width: number }, sizes: number[]) => [
                   : 'border border-white/12 text-(--color-muted) hover:border-white/25 hover:text-(--color-fg)',
               ]}
             >
-              {link.label} {link.href.startsWith('http') ? <>&nearr;</> : <>&rarr;</>}
+              {link.label} {link.href.startsWith('http') || link.newTab ? <>&nearr;</> : <>&rarr;</>}
             </a>
           ))}
         </div>

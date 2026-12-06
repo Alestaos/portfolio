@@ -13,6 +13,21 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **SQT prototypes, playable** (2026-12-06): the combined e-learning entry is now three Games
+  posts: `sqt-interview-practice`, `sqt-clause-detective` and `sqt-lesson-6-clause-6` (newest
+  first, orders -3 to -1), each with screenshots captured in Edge via puppeteer-core.
+  `/games/sqt-elearning-prototypes` 301s to Clause Detective. Playable builds live at
+  `/play/<slug>/`, encrypted with StatiCrypt 3.5 (AES-256) so the public repo only holds
+  ciphertext. Stuart chose this so he can share them with SQT colleagues. **The password is
+  Stuart's and is never written in the repo**; ask him for it. To rebuild after a new version:
+  `npx staticrypt index.html -p <password> --short -c false -d out --remember 30` plus the
+  `--template-*` options (title "SQT prototype preview", SQT green #4F9477 on #1f2427), then copy
+  to `public/play/<slug>/index.html`. Sources: SCORM zips in Downloads
+  (`SQT-ISO9001-2026-Lesson06-Clause6-v1.2-DRAFT-SCORM12.zip`, `ClauseDetective-v14-SCORM12.zip`)
+  and `interview-skills-prototype.zip` (index.html only, never its .git). `/play/` is disallowed
+  in robots.txt, sends X-Robots-Tag noindex, and is skipped by the CSP check. Interview
+  portraits are AI placeholders (Stuart will model Fleurette in Blender if SQT goes ahead).
+  Minerva's intro animation is ElevenLabs. Open: who made the Minerva illustration?
 - **SQT showcase deck** (2026-12-06): from `DownloadsSQT_Digital_Experience_Showcase_v6.pptx` (2 Dec
   2026). Added `writing/sqt-iso-transition-email` (the sent ISO 9001/14001 email, in 3 sections),
   `games/sqt-elearning-prototypes` (Lesson 6 and Clause Detective, prototypes for review) and
@@ -22,11 +37,6 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   "Multimedia Content Developer" (the deck has it flipped). Assumed, so check with Stuart: he
   designed all six covers and the email; the e-learning is HTML/CSS/JS; who made the Detective
   Minerva illustration (AI or not?).
-  SCORM 1.2 packages for both are in Stuart's Downloads (`SQT-ISO9001-2026-Lesson06-Clause6-v1.2-DRAFT-SCORM12.zip`,
-  `ClauseDetective-v14-SCORM12.zip`). Each is a single index.html that runs standalone. Stuart
-  chose screenshots only until SQT signs off. If they go playable later, host them under public/ and
-  link with a Play button in a new tab: the SWA header sets frame-ancestors 'none', so they can't be
-  iframed. Lesson 6 has `const DRAFT = true`, which must be set to false first.
 - **SQT website pages** (2026-12-06): `design/sqt-website-pages` embeds Stuart's four Vimeo
   screencasts (Accreditations, Why SQT, About Us, Our Tutors) through a new `vimeo` field
   (player.vimeo.com added to the CSP frame-src, Do Not Track on). The cover is the Why SQT video

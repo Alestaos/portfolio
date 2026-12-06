@@ -23,7 +23,12 @@ const CSP_META = /<meta\s+http-equiv="content-security-policy"\s+content="([^"]*
 let checked = 0;
 const failures = [];
 
+// Standalone prototypes copied verbatim from public/play/ (password-encrypted
+// with StatiCrypt). They aren't Astro pages and don't carry the site's CSP.
+const STANDALONE = /[\\/]play[\\/]/;
+
 for await (const file of glob(`${DIST}/**/*.html`)) {
+  if (STANDALONE.test(file)) continue;
   const html = await readFile(file, 'utf8');
 
   const cspMatch = html.match(CSP_META);

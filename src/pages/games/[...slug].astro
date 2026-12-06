@@ -12,7 +12,7 @@ type Props = { entry: CollectionEntry<'games'> };
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { role, engine, year, platforms, teamSize, status, course, itchUrl, sourceUrl, trailerUrl } =
+const { role, engine, year, platforms, teamSize, status, course, itchUrl, sourceUrl, trailerUrl, playUrl, playLabel } =
   entry.data;
 
 const statusLabel = {
@@ -34,6 +34,7 @@ const meta = [
 ];
 
 const links = [
+  ...(playUrl ? [{ label: playLabel, href: playUrl, primary: true, newTab: true }] : []),
   ...(itchUrl ? [{ label: 'Play on itch.io', href: itchUrl, primary: true }] : []),
   ...(trailerUrl ? [{ label: 'Watch trailer', href: trailerUrl }] : []),
   ...(sourceUrl ? [{ label: 'Source', href: sourceUrl }] : []),

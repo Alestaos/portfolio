@@ -33,6 +33,18 @@
       "headers": {
         "Cache-Control": "public, max-age=86400"
       }
+    },
+    {
+      "route": "/play/*",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow",
+        "Cache-Control": "no-cache"
+      }
+    },
+    {
+      "route": "/games/sqt-elearning-prototypes",
+      "redirect": "/games/sqt-clause-detective",
+      "statusCode": 301
     }
   ],
   "mimeTypes": {
