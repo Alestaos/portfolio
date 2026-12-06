@@ -13,6 +13,9 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Potion Panic drafts** (2026-12-06): `games/potion-panic-alpha` and `games/potion-panic-beta`,
+  both `draft: true` with placeholder covers and a to-do checklist each. They're reminders only,
+  so build them out after the Beta is submitted (8 Dec 2026).
 - **Animatics live** (2026-12-06): Project Veilwake and Feeding the Lions merged from
   `post/project-veilwake` and set live at Stuart's request, before marking. Their copy is still
   Claude's draft from the storyboards (not yet rewritten in Stuart's voice), and the "What I
