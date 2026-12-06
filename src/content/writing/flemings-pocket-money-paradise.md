@@ -3,7 +3,7 @@ title: "Pocket Money Paradise — Flemings"
 summary: "An original song made for Flemings and used as the soundtrack to a Flemings TikTok. I wrote the lyrics and the story behind them, and Suno generated the music."
 year: 2026
 cover: ../../assets/projects/flemings-pocket-money-paradise/cover.jpg
-coverAlt: "The track's cover art: a glowing pink toy shop lined with shelves of toys and sweets, a neon sign over a sunset window, and gold coins scattered across the floor."
+coverAlt: "Title card for Pocket Money Paradise: gold coins tumbling across a pink-to-violet sky around the song title, with 'Original song' above and 'Flemings Department Store' below."
 client: "Flemings Department Store"
 role: "E-Commerce & Digital Marketing Executive"
 channels: ["TikTok"]
@@ -21,7 +21,7 @@ audio:
 ## How it was made
 
 I wrote all the lyrics and the story behind them. ChatGPT then restructured the lyrics to fit
-Suno's song format, and Suno generated the music from them.
+Suno's song format, and Suno generated the music from them. The cover is a title card made in code with Claude, an AI assistant.
 
 ## Where it ran
 

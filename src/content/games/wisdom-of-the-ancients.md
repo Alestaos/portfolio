@@ -3,7 +3,7 @@ title: "Wisdom of the Ancients — Soundtrack"
 summary: "Three background music tracks for Wisdom of the Ancients, a game of mine still at the concept stage. The music was generated with Suno."
 year: 2026
 cover: ../../assets/projects/wisdom-of-the-ancients/cover.jpg
-coverAlt: "Cover art for Lúcán's Overture: harps and flutes in a moonlit forest pool, with musical notes drifting across the water."
+coverAlt: "Title card for Wisdom of the Ancients: a stone archway glowing green with harp strings inside it, under a full moon in a dark pine forest, with 'Soundtrack' beneath the title."
 role: "Game concept and music direction"
 status: "concept"
 tags: ["Music", "AI music", "Suno", "Game concept", "Background music"]
@@ -17,13 +17,6 @@ audio:
     title: "Emerald Gate Overture"
   - src: /audio/wisdom-of-the-ancients/spider-attack.mp3
     title: "Spider Attack"
-gallery:
-  - src: ../../assets/projects/wisdom-of-the-ancients/02-emerald-gate-overture.jpg
-    alt: "Cover art for Emerald Gate Overture: a glowing green gate between two harps in a misty forest, under a gold crest."
-    caption: "Emerald Gate Overture."
-  - src: ../../assets/projects/wisdom-of-the-ancients/03-spider-attack.jpg
-    alt: "Cover art for Spider Attack: a glowing green orb ringed by golden spikes in a dark stone courtyard."
-    caption: "Spider Attack."
 ---
 
 ## Where it's at
@@ -33,4 +26,4 @@ yet. These three tracks are background music for it.
 
 ## How it was made
 
-The music was generated with Suno from my direction.
+The music was generated with Suno from my direction. The cover is a title card made in code with Claude, an AI assistant.
