@@ -9,8 +9,7 @@ role: "Digital Marketing Executive & Designer"
 deliverables: ["Social media posts (16:9)"]
 tools: ["Photoshop", "Illustrator"]
 tags: ["Social media", "VR", "Illustration", "Before & after"]
-featured: true
-featuredOrder: 2
+featured: false
 order: 4
 draft: false
 gallery:

@@ -8,8 +8,7 @@ client: "Beara Beara"
 role: "Marketing Executive"
 channels: ["Social media (unpublished concept)"]
 tags: ["Social media", "Concept", "Art direction", "Photo manipulation"]
-featured: true
-featuredOrder: 5
+featured: false
 order: -5
 draft: false
 gallery:

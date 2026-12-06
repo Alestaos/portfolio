@@ -8,7 +8,8 @@ client: "SQT Training"
 role: "Multimedia Content Developer"
 deliverables: ["Accreditations page", "Why SQT page", "About Us page", "Our Tutors page"]
 tags: ["Web design", "Web development", "UI", "UX", "Accessibility"]
-featured: false
+featured: true
+featuredOrder: 3
 order: -5
 draft: false
 vimeo:

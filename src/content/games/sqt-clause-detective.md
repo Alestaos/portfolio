@@ -11,7 +11,8 @@ status: "prototype"
 playUrl: "/play/sqt-clause-detective"
 playLabel: "Play the prototype (SQT colleagues, password needed)"
 tags: ["Serious game", "E-learning", "Gamification", "ISO 9001", "Web"]
-featured: false
+featured: true
+featuredOrder: 1
 order: -2
 draft: false
 gallery:

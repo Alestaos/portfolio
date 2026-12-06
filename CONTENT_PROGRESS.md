@@ -93,9 +93,10 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   games and itch.io builds, and a Mersus title ("Digital Marketing & Strategy Consultant") that
   doesn't match the case studies ("Digital Marketing Executive & Designer"). Offered to rework
   it with Stuart.
-- **Homepage pick #2**: Stuart asked for "the Mersus wireframe". I used
-  `mersus-04-wireframe-to-colour`, but it could have meant `mersus-website-mockup`. Not yet
-  confirmed.
+- **Homepage line-up** (2026-12-06, chosen by Stuart, games-led): 1 Interview Practice (hero),
+  2 Clause Detective, 3 Still Life, 4 SQT Website Pages, 5 Beara LinkedIn Brand Introduction. Set
+  with `featured` + `featuredOrder`; the homepage shows 5. The Mersus wireframe, Beara gift card,
+  Old Man WIP and Meet the Grace were unfeatured.
 - Unconfirmed details flagged earlier: tools for the UCD covers, Nightwalker, BitBoi, the other
   XNDK pieces and the cats; which AI tool made the Rolly video; whether BitBoi was UCD work;
   which degree XNDK was for; tools for the Meet Tommy, Grace and LinkedIn Beara pieces.

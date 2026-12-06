@@ -10,8 +10,7 @@ platforms: []
 teamSize: 1
 status: "in-development"
 tags: ["Blender", "3D modelling", "Character", "Work in progress"]
-featured: true
-featuredOrder: 1
+featured: false
 order: 1
 draft: false
 gallery:

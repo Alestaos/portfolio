@@ -11,7 +11,8 @@ status: "prototype"
 playUrl: "/play/sqt-interview-practice"
 playLabel: "Play the prototype (SQT colleagues, password needed)"
 tags: ["Serious game", "E-learning", "Branching dialogue", "Interview skills", "Web"]
-featured: false
+featured: true
+featuredOrder: 0
 order: -3
 draft: false
 gallery:

@@ -12,7 +12,7 @@ status: "released"
 course: "MSc Computing (Games & XR), 3D Animation Pipeline"
 tags: ["Blender", "3D modelling", "Texturing", "Lighting", "Coursework"]
 featured: true
-featuredOrder: 0
+featuredOrder: 2
 order: 0
 draft: false
 gallery:
