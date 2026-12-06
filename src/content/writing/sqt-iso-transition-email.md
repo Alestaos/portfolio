@@ -9,7 +9,7 @@ role: "Multimedia Content Developer"
 channels: ["Email"]
 tags: ["Email marketing", "HTML email", "B2B", "Training", "Campaign"]
 featured: false
-order: -3
+order: -10
 draft: false
 gallery:
   - src: ../../assets/projects/sqt-iso-transition-email/01-hero.jpg
