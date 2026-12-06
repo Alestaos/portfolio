@@ -13,6 +13,11 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Bouncing Balls** (2026-12-06): `games/blender-bouncing-balls`, Blender CA2 (COMPC9065), live like
+  the still life (grading status not confirmed). Copy is from Stuart's Development Diary in the
+  CA2 OneDrive folder. Cover is the render still, the movie is the final EEVEE render
+  (re-encoded), plus four journal screenshots (13, 35, 54, 59). The reference footage itself
+  isn't shown. `videos` moved into the shared schema so Games can use it.
 - **Beara end date** (2026-12-06): About now says Apr – Nov 2026. Stuart resigned on 8 Oct and
   his four-week notice ended on 4 Nov.
 - **Suno songs** (2026-12-06): four new entries with a self-hosted `audio` list (new field on
