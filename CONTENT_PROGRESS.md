@@ -22,6 +22,11 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   "Multimedia Content Developer" (the deck has it flipped). Assumed, so check with Stuart: he
   designed all six covers and the email; the e-learning is HTML/CSS/JS; who made the Detective
   Minerva illustration (AI or not?).
+  SCORM 1.2 packages for both are in Stuart's Downloads (`SQT-ISO9001-2026-Lesson06-Clause6-v1.2-DRAFT-SCORM12.zip`,
+  `ClauseDetective-v14-SCORM12.zip`). Each is a single index.html that runs standalone. Stuart
+  chose screenshots only until SQT signs off. If they go playable later, host them under public/ and
+  link with a Play button in a new tab: the SWA header sets frame-ancestors 'none', so they can't be
+  iframed. Lesson 6 has `const DRAFT = true`, which must be set to false first.
 - **SQT website pages** (2026-12-06): `design/sqt-website-pages` embeds Stuart's four Vimeo
   screencasts (Accreditations, Why SQT, About Us, Our Tutors) through a new `vimeo` field
   (player.vimeo.com added to the CSP frame-src, Do Not Track on). The cover is the Why SQT video
