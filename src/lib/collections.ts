@@ -108,9 +108,32 @@ const byRecency = (a: WorkEntry, b: WorkEntry) =>
   b.data.year - a.data.year || a.data.order - b.data.order || a.data.title.localeCompare(b.data.title);
 
 /** Current work only; archive entries live on their own page via getArchive. */
+/**
+ * Marketing is grouped by employer, most recent role first (Stuart's order, 2026-12-06).
+ * Flemings, SuperValu, Toymaster and Expert were one role under one overall brand.
+ * Within a group, entries fall back to `byRecency`.
+ */
+const marketingEras: RegExp[] = [
+  /^SQT Training/,
+  /^Beara Beara/,
+  /^(Flemings|SuperValu|Toymaster|Expert)/,
+  /^Mersus/,
+  /^Marks & Spencer/,
+];
+
+const marketingEra = (entry: WorkEntry) => {
+  const client = 'client' in entry.data ? entry.data.client : '';
+  const i = marketingEras.findIndex((re) => re.test(client));
+  return i === -1 ? marketingEras.length : i;
+};
+
 export async function getWork(collection: WorkCollection) {
   const entries = await getCollection(collection, isVisible);
-  return entries.filter((entry) => !isArchived(entry)).sort(byRecency);
+  const sort =
+    collection === 'writing'
+      ? (a: WorkEntry, b: WorkEntry) => marketingEra(a) - marketingEra(b) || byRecency(a, b)
+      : byRecency;
+  return entries.filter((entry) => !isArchived(entry)).sort(sort);
 }
 
 /** DeviantArt Era entries: highlights first, then the curated `order`. */

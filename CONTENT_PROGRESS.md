@@ -13,6 +13,10 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Marketing order** (2026-12-06, Stuart): grouped by employer, most recent role first: SQT Training,
+  Beara Beara, then Flemings / SuperValu / Toymaster / Expert (one role, one overall brand), then Mersus,
+  then M&S Athlone; newest first within a group. Set by marketingEras in src/lib/collections.ts, matched
+  on each entry's client name, so new clients need adding there.
 - **Video batch on Azure Blob** (2026-12-06): 8 new Marketing posts with 57 videos:
   `supervalu-social-videos` (12), `toymaster-kimmon-takeover` (4), `toymaster-social-videos` (4),
   `toymaster-santa-day` (5), `marks-and-spencer-athlone` (7 + the school uniform flyer),
