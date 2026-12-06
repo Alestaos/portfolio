@@ -13,6 +13,15 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **SQT showcase deck** (2026-12-06): from `DownloadsSQT_Digital_Experience_Showcase_v6.pptx` (2 Dec
+  2026). Added `writing/sqt-iso-transition-email` (the sent ISO 9001/14001 email, in 3 sections),
+  `games/sqt-elearning-prototypes` (Lesson 6 and Clause Detective, prototypes for review) and
+  `design/sqt-slide-cover-concepts` (options B–E only: A and F carry a client logo, so they're
+  never shown; course details on the covers are illustrative). The deck says the website pages
+  are development previews, not live changes, and `sqt-website-pages` now says so. Title stays
+  "Multimedia Content Developer" (the deck has it flipped). Assumed, so check with Stuart: he
+  designed all six covers and the email; the e-learning is HTML/CSS/JS; who made the Detective
+  Minerva illustration (AI or not?).
 - **SQT website pages** (2026-12-06): `design/sqt-website-pages` embeds Stuart's four Vimeo
   screencasts (Accreditations, Why SQT, About Us, Our Tutors) through a new `vimeo` field
   (player.vimeo.com added to the CSP frame-src, Do Not Track on). The cover is the Why SQT video
