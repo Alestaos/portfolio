@@ -119,7 +119,7 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   doesn't match the case studies ("Digital Marketing Executive & Designer"). Offered to rework
   it with Stuart.
 - **Homepage line-up** (2026-12-06, chosen by Stuart, games-led): 1 Interview Practice (hero),
-  2 Clause Detective, 3 Still Life, 4 SQT Website Pages, 5 Beara LinkedIn Brand Introduction. Set
+  2 Clause Detective, 3 Still Life, 4 SQT Website Pages, 5 Bouncing Balls (swapped in for the Beara LinkedIn piece the same day). Set
   with `featured` + `featuredOrder`; the homepage shows 5. The Mersus wireframe, Beara gift card,
   Old Man WIP and Meet the Grace were unfeatured.
 - Unconfirmed details flagged earlier: tools for the UCD covers, Nightwalker, BitBoi, the other

@@ -8,8 +8,7 @@ client: "Beara Beara"
 role: "Marketing Executive"
 channels: ["LinkedIn"]
 tags: ["Social media", "Brand storytelling", "Content", "Art direction"]
-featured: true
-featuredOrder: 4
+featured: false
 order: -3
 draft: false
 gallery:

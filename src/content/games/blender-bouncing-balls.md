@@ -11,7 +11,8 @@ teamSize: 1
 status: "released"
 course: "MSc Computing (Games & XR), 3D Animation Pipeline"
 tags: ["Blender", "Animation", "Graph Editor", "Materials", "Lighting", "Coursework"]
-featured: false
+featured: true
+featuredOrder: 4
 order: 0
 draft: false
 videos:
