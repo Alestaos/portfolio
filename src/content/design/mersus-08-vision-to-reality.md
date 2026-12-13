@@ -12,7 +12,6 @@ tags: ["Infographic", "VR", "Illustration", "B2B"]
 featured: false
 order: 8
 draft: false
-added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-08-vision-to-reality/01-process-infographic.jpg
     alt: "Infographic with four labelled steps joined by dashed lines to a central VR user: Consult — clients bring challenges, Mersus proposes VR solutions; Analyse — data flows, insights grow, performance shows; Develop — ideas are developed, prototypes refined, feedback embraced; Deploy — ready, trained, deployed, VR in action."

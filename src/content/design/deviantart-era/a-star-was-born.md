@@ -2,7 +2,6 @@
 title: "A Star Was Born"
 summary: "Two versions of the same night-city signature banner, \"A Star Was Born, Who Out Shone Us All\", with different type treatments."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/britney2sky.png
 coverAlt: "Wide banner: a figure in a black leather jacket on the left, against blurred night-city lights, with \"A Star Was Born\" and \"Who Out Shone Us All\" in glowing gold type."
 client: "Personal project"

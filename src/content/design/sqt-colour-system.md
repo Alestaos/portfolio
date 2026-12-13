@@ -11,7 +11,6 @@ tags: ["Branding", "Brand guidelines", "Identity", "Colour", "Logo"]
 featured: false
 order: -3
 draft: false
-added: 2026-11-22T11:38:09.000Z
 gallery:
   - src: ../../assets/projects/sqt-colour-system/01-colour-system.jpg
     alt: "Page 03 of the SQT visual identity guidelines on a charcoal background: 'Colour System — a purposeful palette for a trusted training brand'. Primary colours SQT Green #4F9477 and Ocean Blue #005C83 as large slanted panels; secondary colours Deep Green #384B42, Soft Sage #9AB0A6, Sky Blue #498EB9, Gold #F4B70C and Off-White #F2F2F2; neutrals Light Grey #BFBFBF, Mid Grey #A6A6A6 and Dark Grey #7F7F7F; and a colour usage note along the bottom."

@@ -12,7 +12,6 @@ tags: ["Social media", "VR", "Photo manipulation", "Typography"]
 featured: false
 order: 6
 draft: false
-added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-06-the-future-is-next/01-variant-a.jpg
     alt: "Variant A — headline centred mid-frame with the Mersus logo stacked beneath."

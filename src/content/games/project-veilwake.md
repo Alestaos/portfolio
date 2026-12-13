@@ -14,7 +14,6 @@ tags: ["Narrative design", "Storyboard", "Animatic", "Branching dialogue", "Cour
 featured: false
 order: 0
 draft: false
-added: 2026-11-22T11:57:49.000Z
 videos:
   - src: /videos/project-veilwake/01-animatic.mp4
     poster: ../../assets/projects/project-veilwake/01-laxis-question.jpg

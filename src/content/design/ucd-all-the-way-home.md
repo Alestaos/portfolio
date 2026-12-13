@@ -11,7 +11,6 @@ tags: ["Photo manipulation", "Album art", "Digital editing", "Coursework"]
 featured: false
 order: 1
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/ucd-all-the-way-home/01-cover.jpg
     alt: "Full cover — a lone silhouetted figure stands on a dark ridge looking up into a swirling, fiery galaxy; a rocket climbs behind him, an inverted city hangs from the top of the frame, and 'All the Way Home' runs in spaced capitals along the bottom."

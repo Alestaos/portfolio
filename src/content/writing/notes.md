@@ -7,7 +7,6 @@ coverAlt: "Placeholder cover, unused — this entry is draft-only and never buil
 client: "—"
 role: "—"
 draft: true
-added: 2026-09-30T17:36:27.000Z
 ---
 
 Checklist for adding a gallery of images to a `writing` (or `design`/`games`)

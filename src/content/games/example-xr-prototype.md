@@ -15,7 +15,6 @@ tags: ["Unity", "XR", "Hand tracking", "C#"]
 featured: true
 order: 0
 draft: true
-added: 2026-09-29T18:14:17.000Z
 ---
 
 > Replace this file with a real project. Delete `itchUrl` if there's no

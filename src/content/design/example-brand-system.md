@@ -12,7 +12,6 @@ tags: ["Branding", "Identity", "Print"]
 featured: true
 order: 0
 draft: true
-added: 2026-09-29T18:14:17.000Z
 ---
 
 > Replace this file with a real case study. The frontmatter above shows every

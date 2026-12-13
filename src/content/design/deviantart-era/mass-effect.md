@@ -2,7 +2,6 @@
 title: "Mass Effect"
 summary: "A Mass Effect fan banner split into a grid of glowing orange tiles, subtitled \"Dark Desires\"."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/masseffect1.png
 coverAlt: "Wide banner broken into a grid of glowing orange and red tiles of different sizes, one showing Commander Shepard in N7 armour. Text reads \"Mass Effect\" and \"Dark Desires\"."
 client: "Personal project"

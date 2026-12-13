@@ -2,7 +2,6 @@
 title: "MistMuse"
 summary: "A deep navy, starry signature banner with a blue-haired anime character framed by white flowers and berries."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/newborn.png
 coverAlt: "Wide navy banner with a soft starry texture and \"MistMuse\" in pale lettering, with an anime girl with blue hair and dark eyes surrounded by white flowers and dark berries on the right."
 client: "Personal project"

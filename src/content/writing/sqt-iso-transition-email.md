@@ -11,7 +11,6 @@ tags: ["Email marketing", "HTML email", "B2B", "Training", "Campaign"]
 featured: false
 order: -10
 draft: false
-added: 2026-12-06T10:56:20.000Z
 gallery:
   - src: ../../assets/projects/sqt-iso-transition-email/01-hero.jpg
     alt: "The email's opening: the SQT logo, a dark green hero reading 'Standards evolve. Stay ready.', a 'Live virtual workshops, 7 December 2026' label, a Book Now button, and an intro headed 'A clear path from change to action.'"

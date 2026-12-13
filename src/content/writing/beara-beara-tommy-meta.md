@@ -11,7 +11,6 @@ tags: ["Campaign", "Paid social", "Art direction", "Product"]
 featured: false
 order: -4
 draft: false
-added: 2026-10-03T10:07:07.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-tommy-meta/01-from-city-streets.jpg
     alt: "'From city streets…' — a hand carrying the tan Tommy backpack by its top handle along a black-and-white cobbled old-town street."

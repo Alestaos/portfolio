@@ -2,7 +2,6 @@
 title: "Love First Kiss"
 summary: "A tall, narrow strip of offset manga panels in soft pink, with the script line \"Loves First Kiss\" running up the frame."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/Fruuba.gif
 coverAlt: "Tall narrow strip of offset, overlapping manga panels in pale pink and white, with \"Loves First Kiss\" and \"Neo Android\" written vertically in script."
 client: "Personal project"

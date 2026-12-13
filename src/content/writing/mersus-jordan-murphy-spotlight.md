@@ -12,7 +12,6 @@ tags: ["Content writing", "Blog", "Employee spotlight", "Social media"]
 featured: false
 order: 0
 draft: false
-added: 2026-10-02T20:55:06.000Z
 externalUrl: "https://mersus.ie/jordan-murphy-leading-innovation-with-avatar-academy/"
 gallery:
   - src: ../../assets/projects/mersus-jordan-murphy-spotlight/01-spotlight-banner.jpg

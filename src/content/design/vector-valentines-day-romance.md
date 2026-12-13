@@ -12,7 +12,6 @@ tags: ["Vector", "Illustration", "Seasonal", "Social media"]
 featured: false
 order: 3
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/vector-valentines-day-romance/01-valentine.jpg
     alt: "Full artwork — a soft blush gradient square with two hands rising from the bottom, cupped around a pink heart that overlaps a dark-red outline heart edged with dots, with small star accents, titled 'Valentines Day Romance' beneath."

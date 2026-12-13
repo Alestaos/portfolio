@@ -15,7 +15,6 @@ featured: true
 featuredOrder: 4
 order: 0
 draft: false
-added: 2026-12-06T10:30:39.000Z
 videos:
   - src: /videos/blender-bouncing-balls/final-render.mp4
     poster: ../../assets/projects/blender-bouncing-balls/01-final-render.png

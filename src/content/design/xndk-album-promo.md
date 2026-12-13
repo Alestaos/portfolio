@@ -12,7 +12,6 @@ tags: ["Double exposure", "Photo manipulation", "Music", "Coursework"]
 featured: false
 order: 5
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/xndk-album-promo/01-dreams-and-nightmares.jpg
     alt: "Album promo — a clean white background with a man's three-quarter profile at the centre; a starry night sky with a coiled dragon shows through his hair and an orange, burning city skyline through his neck and shoulders. 'DREAMS — Xndk' sits on the left and 'NIGHTMARES — Presave' on the right."

@@ -2,7 +2,6 @@
 title: "Angelic Complexity"
 summary: "A dark red forum signature built around a winged anime character, with sweeping light streaks and a condensed title."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/a2neo.png
 coverAlt: "Wide banner: an anime girl with long dark hair and folded dark wings, eyes closed, against deep red and black, with thin white light streaks. Text reads \"Angelic Complexity\" and \"Neo Android\"."
 client: "Personal project"

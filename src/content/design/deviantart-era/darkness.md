@@ -2,7 +2,6 @@
 title: "Darkness"
 summary: "A moody, red-tinted figure in shadow beside a short verse in spaced capitals, split by a decorative floral divider."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/_darkness__by_neoandroid_dl0y7v-fullview.jpg
 coverAlt: "Black background: a red-tinted woman in shadow with dark tendrils on the left; on the right, the lines \"Why am I not seen in the darkness\" and \"In the night you call for me\" in spaced capitals, repeated above and below a floral divider."
 client: "Personal project"

@@ -11,7 +11,6 @@ tags: ["Social media", "Concept", "Art direction", "Photo manipulation"]
 featured: false
 order: -5
 draft: false
-added: 2026-10-02T19:42:18.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-meet-the-grace/01-at-ease.jpg
     alt: "Full post — a starry night sky over dark trees, the script headline 'At ease in your own company', a woman in a pink striped blouse lying on the grass with the Grace bag at her hip, and 'Meet The Grace' along the bottom."

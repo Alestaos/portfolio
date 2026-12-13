@@ -12,7 +12,6 @@ tags: ["Vector", "Illustration", "Album art", "Geometric"]
 featured: false
 order: 1
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/vector-different-shades-of-music/01-album-art.jpg
     alt: "Full artwork — a square composition of intersecting circles like a record and its label, crossed by diagonal bands in plum, blush, lavender and navy, titled 'Different Shades of Music' beneath."

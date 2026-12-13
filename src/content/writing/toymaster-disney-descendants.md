@@ -11,7 +11,6 @@ tags: ["Video", "Social media", "Toys", "Motion"]
 featured: false
 order: 0
 draft: false
-added: 2026-10-03T10:34:09.000Z
 gallery:
   - src: ../../assets/projects/toymaster-disney-descendants/01-reel-frame.jpg
     alt: "Reel frame — the pink-haired doll centre frame on black, with several hands holding phones up to photograph her, as if she's a celebrity."

@@ -2,7 +2,6 @@
 title: "You Found Me, You Loved Me"
 summary: "A manga-inspired composition layering a character over panels and speech bubbles, finished with a decorative script title."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/you_found_me_by_neoandroid_d2wn301-pre.jpg
 coverAlt: "A character with very long black hair in a black outfit stands in the foreground, over a background of manga panels tinted red and pink, framed by a pink border with \"You Found Me, You Loved Me\" in script."
 client: "Personal project"

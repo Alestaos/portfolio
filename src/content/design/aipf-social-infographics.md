@@ -12,7 +12,6 @@ tags: ["Infographic", "Education", "Charity", "Social media"]
 featured: false
 order: 10
 draft: false
-added: 2026-10-02T20:02:31.000Z
 gallery:
   - src: ../../assets/projects/aipf-social-infographics/01-social-dimensions.png
     alt: "Social Dimensions infographic — 1080×1080 square, 1080×1350 portrait, 1920×1080 widescreen and 1080×1920 reels/stories tiles, each marked with the platforms it suits, and a phone mockup labelling the areas covered by the username and captions, the display area and the core CTA."

@@ -11,7 +11,6 @@ tags: ["Social media", "Brand storytelling", "Content", "Art direction"]
 featured: false
 order: -3
 draft: false
-added: 2026-10-02T19:38:38.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-linkedin-newspaper/01-newspaper-post.jpg
     alt: "Full newspaper-style post — masthead 'Beara Beara', strapline 'Independently designed. Ethically made. Handmade to last.', and four columns: We are Beara Beara, Designed for people, A family not a factory, and Designed for real life."

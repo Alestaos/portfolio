@@ -2,7 +2,6 @@
 title: "Mummy"
 summary: "A golden retriever nuzzling a pale puppy, edited bright and high-key with vivid greens."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/mummy_by_neoandroid_dpx1dd-400t.jpg
 coverAlt: "A golden retriever lowering its head to a pale puppy in long grass, edited bright and high-key with vivid green leaves, with \"Mummy\" in green script."
 client: "Personal project"

@@ -2,7 +2,6 @@
 title: "Angelus Viscus"
 summary: "An oval guild emblem: a winged silhouette over a blue sunburst, with \"Angelus Viscus\" in script."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/angelguildicon.png
 coverAlt: "An oval emblem with a dark border: a black silhouette of a woman with large white wings, in front of a blue sunburst with swirls, and \"Angelus Viscus\" in script along the bottom."
 client: "Personal project"

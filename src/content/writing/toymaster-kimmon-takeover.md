@@ -11,7 +11,6 @@ tags: ["Video","Short-form","Unboxing","Toys","Social media"]
 featured: false
 order: 0
 draft: false
-added: 2026-12-06T12:31:50.000Z
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/toymaster-kimmon-takeover/01.mp4
     poster: ../../assets/projects/toymaster-kimmon-takeover/posters/01.jpg

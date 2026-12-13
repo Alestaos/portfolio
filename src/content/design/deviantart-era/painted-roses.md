@@ -2,7 +2,6 @@
 title: "Painted Roses"
 summary: "A close-up of cream roses given a soft, painterly finish and warm, glowing highlights."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/painted_roses_by_neoandroid_dp58ek-fullview.jpg
 coverAlt: "A close-up of several cream-coloured roses filling the frame, with a soft painterly texture and warm glowing highlights."
 client: "Personal project"

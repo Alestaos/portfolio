@@ -11,7 +11,6 @@ tags: ["Photo manipulation", "Music", "Promo", "Coursework"]
 featured: false
 order: 2
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/xndk-nari/01-nari-promo.jpg
     alt: "Nari promo — a grey, windswept outer image torn diagonally to reveal Nari's face and copper hair in warm colour beneath, with 'X N D K' in the corner and 'Nari' in orange script."

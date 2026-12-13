@@ -13,7 +13,6 @@ tags: ["C#", ".NET", "Console", "Game systems", "RPG", "Learning project"]
 featured: false
 order: 0
 draft: false
-added: 2026-11-22T12:55:49.000Z
 gallery:
   - src: ../../assets/projects/verties-revenge/00-playthrough.webp
     alt: "Animated playthrough: the gauntlet prints fight by fight, with the player beating Rusty Probe, Mark II Remote and then Vertie's Shadow on 3 HP. After a keypress, Vertie's Maze runs for 40 steps as the droids patrol and Vertie's Shadow enters halfway and hunts down the player."

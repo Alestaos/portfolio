@@ -2,7 +2,6 @@
 title: "Randomness"
 summary: "A quick Photoshop experiment: a deep red banner crossed with glowing white light threads."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/radomness_by_neoandroid_dpdce3-375w-2x.jpg
 coverAlt: "A wide, short banner of deep red crossed by thin, glowing white light threads and starbursts."
 client: "Personal project"

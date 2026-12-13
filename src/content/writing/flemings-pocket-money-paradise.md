@@ -12,7 +12,6 @@ tags: ["Music", "AI music", "Suno", "Toys", "Social media"]
 featured: false
 order: 0
 draft: false
-added: 2026-12-06T09:58:26.000Z
 audio:
   - src: /audio/flemings-pocket-money-paradise/pocket-money-paradise.mp3
     title: "Pocket Money Paradise"

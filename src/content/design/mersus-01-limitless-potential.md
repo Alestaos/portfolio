@@ -12,7 +12,6 @@ tags: ["Social media", "VR", "Photo manipulation", "Illustration"]
 featured: false
 order: 1
 draft: false
-added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-01-limitless-potential/01-limitless-potential.jpg
     alt: "Limitless Potential post — a starfield rises out of the man's head in a soft rounded shape, with neon cyan line art of a dragon, an archer, a footballer, an astronaut and a floating child wearing a VR headset."

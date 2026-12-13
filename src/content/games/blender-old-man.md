@@ -13,7 +13,6 @@ tags: ["Blender", "3D modelling", "Character", "Work in progress"]
 featured: false
 order: 1
 draft: false
-added: 2026-10-02T20:07:03.000Z
 gallery:
   - src: ../../assets/projects/blender-old-man/01-pre-materials-render.png
     alt: "Full pre-materials render — the blocky old man character in clay grey, with a single hard light casting strong shadows across his body and face."

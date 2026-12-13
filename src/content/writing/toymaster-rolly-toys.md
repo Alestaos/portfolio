@@ -11,7 +11,6 @@ tags: ["Poster", "Video", "AI animation", "Toys"]
 featured: false
 order: 0
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/toymaster-rolly-toys/01-poster.jpg
     alt: "Full poster — the Rolly Toys logo on a yellow band with tyre-track graphics at top, 'Your Adventure Starts Here!' in chunky yellow type, a red ride-on tractor with a front loader on a teal-green ground, and the Flemings, Flemings website and humm logos along the bottom."

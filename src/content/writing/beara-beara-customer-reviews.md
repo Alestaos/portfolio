@@ -11,7 +11,6 @@ tags: ["Social media", "Reviews", "Content", "Art direction"]
 featured: false
 order: -2
 draft: false
-added: 2026-10-02T19:27:12.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-customer-reviews/01-rebecca-review-post.jpg
     alt: "Square social post — the black Rebecca handbag on marble with dried pampas, and a five-star review quote on a cream panel."

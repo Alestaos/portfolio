@@ -2,7 +2,6 @@
 title: "I'm Supergirl"
 summary: "Supergirl flies between skyscrapers seen from street level, a composition built on extreme perspective, dramatic light and motion blur."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/i_m_supergirl_by_neoandroid_d2vwhix-fullview.jpg
 coverAlt: "Looking up between tall blue glass skyscrapers into a bright sky, an illustrated Supergirl with blonde hair and a green cape flies towards the viewer, with strong radial motion blur."
 client: "Personal project"

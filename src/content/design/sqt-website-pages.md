@@ -12,7 +12,6 @@ featured: true
 featuredOrder: 3
 order: -5
 draft: false
-added: 2026-12-06T10:49:57.000Z
 vimeo:
   - id: "1251707742"
     hash: "85ffc2ea93"

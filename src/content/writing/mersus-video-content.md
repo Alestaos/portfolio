@@ -11,7 +11,6 @@ tags: ["Video","VR","LinkedIn","B2B","Social media"]
 featured: false
 order: 0
 draft: false
-added: 2026-12-06T12:31:50.000Z
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/mersus-video-content/01.mp4
     poster: ../../assets/projects/mersus-video-content/posters/01.jpg

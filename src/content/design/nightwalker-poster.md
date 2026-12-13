@@ -11,7 +11,6 @@ tags: ["Poster", "Photo manipulation", "Typography", "Coursework"]
 featured: false
 order: 4
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/nightwalker-poster/01-poster.jpg
     alt: "Full poster — the 'Nightwalker' title in a jagged, glitching typeface across the top, a hooded figure looking down with his face washed in magenta light, a red-and-blue city skyline below, and the tagline 'One man, one night, two lives' at the foot."

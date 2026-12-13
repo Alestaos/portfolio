@@ -12,7 +12,6 @@ tags: ["Social media", "VR", "Illustration", "Before & after"]
 featured: false
 order: 4
 draft: false
-added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-04-wireframe-to-colour/01-wireframe.jpg
     alt: "Wireframe stage — the inside of a VR headset, with neon outline figures drawn in glowing line work in each lens."

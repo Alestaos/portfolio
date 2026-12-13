@@ -14,7 +14,6 @@ tags: ["XR", "VR training", "Storyboard", "Animatic", "Coursework"]
 featured: false
 order: 0
 draft: false
-added: 2026-11-22T11:57:49.000Z
 videos:
   - src: /videos/feeding-the-lions/01-animatic.mp4
     poster: ../../assets/projects/feeding-the-lions/01-dinner-time.jpg

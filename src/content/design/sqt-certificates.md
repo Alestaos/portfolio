@@ -11,7 +11,6 @@ tags: ["Print", "Certificates", "Branding", "Layout"]
 featured: false
 order: -2
 draft: false
-added: 2026-11-22T11:38:09.000Z
 gallery:
   - src: ../../assets/projects/sqt-certificates/01-irca-achievement.jpg
     alt: "Certificate of Achievement with a deep green header, the SQT Training logo and a sage curve, a green placeholder learner name, 'ISO 9001:2026 Internal Auditor (QMS) Training Course' beside a green rule, a row with completion date, certificate number and learner number, the CQI | IRCA certified course mark, two director sign-off lines and the HECA member mark."

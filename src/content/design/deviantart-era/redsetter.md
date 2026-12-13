@@ -2,7 +2,6 @@
 title: "Redsetter"
 summary: "A red setter in profile, edited with a crosshatched texture and rich, saturated reds and greens."
 year: 2011
-added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/redsetter_by_neoandroid_dptf9z-375w-2x.jpg
 coverAlt: "Portrait of a red setter dog in profile against a green background, with a crosshatched texture over the image, a round tag on its collar, and \"Redsetter\" in script."
 client: "Personal project"

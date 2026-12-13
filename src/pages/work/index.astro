@@ -17,7 +17,7 @@ const archiveHighlights = archived
 // The "Now" card beside the intro. Update the role lines when they change, and point
 // `latestSlug` at whichever post should be shown off.
 // The "Now" card beside the intro. Update the role lines when they change. The carousel
-// shows the five newest posts across every discipline, by their `added` date.
+// takes the most recent posts from each section in turn (see getLatest).
 const now = {
   role: 'Multimedia Content Developer',
   employer: 'SQT Training',
@@ -71,7 +71,7 @@ const sections = [
       >
         <div class="now-carousel relative aspect-16/10 overflow-hidden bg-(--color-ink)" role="region" aria-label="Latest work">
           {
-            latest.map((slide, i) => (
+            latest.map((slide) => (
               <a
                 href={slide.href}
                 data-discipline={slide.entry.collection}
@@ -82,7 +82,7 @@ const sections = [
                   alt={slide.alt}
                   widths={[400, 800]}
                   sizes="(min-width: 1024px) 320px, (min-width: 448px) 448px, 100vw"
-                  loading={i === 0 ? 'eager' : 'lazy'}
+                  loading="eager"
                   class="h-full w-full object-cover transition-transform duration-700 ease-(--ease-out-expo) group-hover/slide:scale-[1.04]"
                 />
                 <div

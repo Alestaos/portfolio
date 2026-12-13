@@ -14,7 +14,6 @@ tags: ["E-learning", "Instructional design", "Interactive", "ISO 9001", "Web"]
 featured: false
 order: -1
 draft: false
-added: 2026-12-06T11:21:01.000Z
 gallery:
   - src: ../../assets/projects/sqt-lesson-6-clause-6/01-threat-or-opportunity.jpg
     alt: "Activity 'Threat or opportunity?': six things SWIFT's managers think might happen, such as a supplier delivering late or a retailer asking for next-day delivery, each with Threat and Opportunity buttons."

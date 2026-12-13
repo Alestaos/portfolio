@@ -11,7 +11,6 @@ tags: ["Photo manipulation", "Album art", "Digital editing", "Coursework"]
 featured: false
 order: 2
 draft: false
-added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/ucd-all-the-way-home-special/01-cover.jpg
     alt: "Full cover — a lone swimmer silhouetted against a burst of light, rising through a sea that turns into a galaxy, with a lit-up city skyline far below and 'All the Way Home' in spaced capitals across the top."
