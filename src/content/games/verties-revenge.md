@@ -51,7 +51,7 @@ AI who's tired of training Padawans and wants to become the Master herself, so t
 being friendly. In the full game you create a Padawan, choose whether they lean toward the Force or the Saber,
 and that choice keeps mattering for the rest of the game. The core systems are built, and the character creator and story come next.
 
-It's my capstone for Zero to Programmer, an eight-week C# course Tim tutored me through before
+It's my capstone for Zero to Programmer, an eight-week tutored C# course I took before
 starting my MSc. Console first, on purpose: no engine to hide behind, just the systems.
 
 ## What's built so far
@@ -92,8 +92,8 @@ character creator and battle layout.
 
 ## How it was made
 
-I wrote the code myself across the course, building on Tim's lesson starters and taking them
-further. Tim tutored the course, and an AI assistant (Claude) reviewed my code and asked questions
+I wrote the code myself across the course, building on my tutor's lesson starters and taking them
+further. An AI assistant (Claude) reviewed my code and asked questions
 as I worked, rather than writing the game for me. I drew most of the title logo myself, used
 ChatGPT to finish the colouring while I was sick, and then vectorised it. The terminal screenshots
 are real output from the current build, shown in a terminal-style frame.
