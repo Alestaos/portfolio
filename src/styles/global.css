@@ -321,3 +321,30 @@
 }
 .now-dot { animation: now-pulse 2.4s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .now-dot { animation: none; } }
+
+/* "Now" card carousel on /work: five slides cross-fade in turn, 6s each, no JavaScript.
+   visibility is animated too, so only the showing slide can be clicked or tabbed to.
+   Hovering or focusing the carousel pauses it. */
+@keyframes now-slide {
+  0% { opacity: 0; visibility: hidden; }
+  3%, 18% { opacity: 1; visibility: visible; }
+  21%, 100% { opacity: 0; visibility: hidden; }
+}
+@keyframes now-pip {
+  0% { transform: scaleX(0); }
+  20% { transform: scaleX(1); }
+  20.01%, 100% { transform: scaleX(0); }
+}
+.now-slide { animation: now-slide 30s linear infinite both; }
+.now-pip-fill { transform: scaleX(0); animation: now-pip 30s linear infinite both; }
+.now-slide:nth-of-type(2), .now-pip:nth-child(2) .now-pip-fill { animation-delay: 6s; }
+.now-slide:nth-of-type(3), .now-pip:nth-child(3) .now-pip-fill { animation-delay: 12s; }
+.now-slide:nth-of-type(4), .now-pip:nth-child(4) .now-pip-fill { animation-delay: 18s; }
+.now-slide:nth-of-type(5), .now-pip:nth-child(5) .now-pip-fill { animation-delay: 24s; }
+.now-carousel:hover :is(.now-slide, .now-pip-fill),
+.now-carousel:focus-within :is(.now-slide, .now-pip-fill) { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .now-slide, .now-pip-fill { animation: none; }
+  .now-slide:not(:first-of-type) { visibility: hidden; opacity: 0; }
+  .now-pip:first-child .now-pip-fill { transform: scaleX(1); }
+}

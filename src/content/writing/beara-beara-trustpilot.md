@@ -11,6 +11,7 @@ tags: ["Print", "In-store", "Illustration", "Reviews"]
 featured: false
 order: -1
 draft: false
+added: 2026-10-02T19:20:01.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-trustpilot/01-trustpilot-card.jpg
     alt: "Full Trustpilot display card — cream parchment background, ornate border, Beara Beara script logo, QR code, Trustpilot logo and bearabeara.co.uk."

@@ -2,6 +2,7 @@
 title: "Beauty Divine"
 summary: "A blazing orange and gold celebrity photo signature, layered with bokeh circles and a decorative script title."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/britney2.png
 coverAlt: "Wide banner in saturated orange, yellow and red: two blended photos of a blonde woman, overlaid with soft bokeh circles, and \"Beauty Divine\" and \"Neo Android\" in script."
 client: "Personal project"

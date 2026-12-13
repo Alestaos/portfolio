@@ -14,6 +14,7 @@ tags: ["Serious game", "E-learning", "Branching dialogue", "Interview skills", "
 featured: false
 order: -3
 draft: false
+added: 2026-12-06T11:21:01.000Z
 gallery:
   - src: ../../assets/projects/sqt-interview-practice/01-briefing.jpg
     alt: "The candidate briefing sheet from Coffee Ark for a Quality Coordinator role: the interviewer, format, length and pass mark, a description of the role, what the interviewer is looking for, and the six questions to come."

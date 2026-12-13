@@ -14,6 +14,7 @@ tags: ["Unreal Engine", "Blueprints", "Game development", "Coursework"]
 featured: false
 order: -4
 draft: false
+added: 2026-12-13T11:00:00.000Z
 itchUrl: https://alestaos.itch.io/potion-panic-alpha
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/potion-panic-alpha/01.mp4

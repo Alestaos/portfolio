@@ -2,6 +2,7 @@
 title: "Avatar Base"
 summary: "A tiny 100-pixel avatar base: a dusky starfield texture framed by a film-strip border."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/avatar_base_by_neoandroid_dt6k8k-fullview.jpg
 coverAlt: "A small square avatar: a dark purple, starry texture framed by a white film-strip border with sprocket holes down the left side."
 client: "Personal project"

@@ -12,6 +12,7 @@ tags: ["Social media", "VR", "Photo manipulation", "Avatars"]
 featured: false
 order: 5
 draft: false
+added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-05-training-evolution/01-face-wireframe.jpg
     alt: "Training Evolution post — a cyan triangulated face-tracking mesh mapped over a man's face, between 'Training' and a bold 'Evolution'."

@@ -12,6 +12,7 @@ tags: ["Video","Short-form","Social media","Retail","Grocery"]
 featured: false
 order: 1
 draft: false
+added: 2026-12-06T12:31:50.000Z
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/supervalu-social-videos/06.mp4
     poster: ../../assets/projects/supervalu-social-videos/posters/06.jpg

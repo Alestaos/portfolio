@@ -11,6 +11,7 @@ tags: ["Photo manipulation", "Music", "Promo", "Coursework"]
 featured: false
 order: 1
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/xndk-demi/01-demi-promo.jpg
     alt: "Demi promo — a monochrome portrait torn open across the eye and lips to reveal colour beneath, with 'X N D K' spaced across the frame and 'Demi' in pink handwritten script."

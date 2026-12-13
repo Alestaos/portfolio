@@ -2,6 +2,7 @@
 title: "Assassin"
 summary: "A green-toned signature banner pairing an anime character with grid textures and sharp, radiating light lines."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/assassin.png
 coverAlt: "Wide banner washed in green: a grid texture and white radiating lines on the left, an anime girl with long dark hair and green eyes on the right. Text reads \"Assassin\" and \"Neo Android\"."
 client: "Personal project"

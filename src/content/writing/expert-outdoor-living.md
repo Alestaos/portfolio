@@ -11,6 +11,7 @@ tags: ["Campaign", "Paid social", "Retail", "Art direction"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-02T19:00:46.000Z
 gallery:
   - src: ../../assets/projects/expert-outdoor-living/01-eden-2-seater-lounge.png
     alt: "Eden 2 Seater Lounge Set ad — green rope-weave sofa and armchair around an acacia coffee table."

@@ -11,6 +11,7 @@ tags: ["Photo manipulation", "Music", "Promo", "Coursework"]
 featured: false
 order: 3
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/xndk-xaveri/01-xaveri-promo.jpg
     alt: "Xaveri promo — a moody portrait of Xaveri wearing studio headphones, torn diagonally from top left to bottom right, with 'X N D K' at top right and 'Xaveri' in red script at bottom left."

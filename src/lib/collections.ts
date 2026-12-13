@@ -151,6 +151,15 @@ export async function getArchive() {
 export const periodFor = (entry: WorkEntry) =>
   'archive' in entry.data && entry.data.archive ? entry.data.archive.period : String(entry.data.year);
 
+/** Newest entries across every discipline, by the date they went up on the site. */
+export async function getLatest(limit = 5) {
+  const { design, games, writing } = await getAllWork();
+  return [...design, ...games, ...writing]
+    .filter((entry) => entry.data.added)
+    .sort((a, b) => b.data.added!.getTime() - a.data.added!.getTime() || byRecency(a, b))
+    .slice(0, limit);
+}
+
 export async function getAllWork() {
   const [design, games, writing] = await Promise.all([
     getWork('design'),

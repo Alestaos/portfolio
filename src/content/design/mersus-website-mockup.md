@@ -12,6 +12,7 @@ tags: ["Web design", "UI", "VR", "Mockup"]
 featured: false
 order: 9
 draft: false
+added: 2026-10-03T10:22:28.000Z
 gallery:
   - src: ../../assets/projects/mersus-website-mockup/02-hero-and-results.jpg
     alt: "Hero and results — navigation, the Avatar Academy logo with 'Award-Winning Immersion' beside a neon wireframe VR figure, a 'Who We Are' paragraph, and four circular stat rings: 80% skill retention, 60% time saved, 80% learner engagement and 75% efficiency."

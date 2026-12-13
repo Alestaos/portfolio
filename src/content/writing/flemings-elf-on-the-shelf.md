@@ -12,6 +12,7 @@ tags: ["Video", "Christmas", "Campaign", "Toys"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-01T19:39:17.000Z
 videos:
   - src: /videos/flemings-elf-on-the-shelf/01-break-in-at-flemings.mp4
     poster: ../../assets/projects/flemings-elf-on-the-shelf/01-break-in-at-flemings-cover.jpg

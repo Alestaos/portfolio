@@ -12,6 +12,7 @@ tags: ["Video","Short-form","Live content","Christmas","Event"]
 featured: false
 order: -1
 draft: false
+added: 2026-12-06T12:31:50.000Z
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/flemings-evening-of-christmas/01.mp4
     poster: ../../assets/projects/flemings-evening-of-christmas/posters/01.jpg

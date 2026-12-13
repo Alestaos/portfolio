@@ -12,6 +12,7 @@ tags: ["Print", "Editorial", "Brochure", "Branding"]
 featured: false
 order: -1
 draft: false
+added: 2026-10-28T12:45:38.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-brand-brochure/01-page.jpg
     alt: "Front cover — two leather bags on a ledge with Westminster and Big Ben behind, the Beara Beara London logo, 'Handmade Leather Bags', 'Timeless Design, Crafted To Last' and 'Est. 2012'."

@@ -2,6 +2,7 @@
 title: "Something Abstract"
 summary: "A tilted oval of fragmented grey shapes wrapped in silver crescent bands."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/something_abstract_by_neoandroid_dp5aro-375w-2x.png
 coverAlt: "A tilted oval filled with fragmented grey and brown brush shapes, wrapped by silver crescent-shaped bands, with \"An Abstract Desgin By Stuart\" in orange capitals above."
 client: "Personal project"

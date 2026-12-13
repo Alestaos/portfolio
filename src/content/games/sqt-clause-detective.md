@@ -15,6 +15,7 @@ featured: true
 featuredOrder: 1
 order: -2
 draft: false
+added: 2026-12-06T11:21:01.000Z
 gallery:
   - src: ../../assets/projects/sqt-clause-detective/01-briefing.jpg
     alt: "The briefing for Case File 01, The Motive: Detective Minerva beside a card explaining the purpose of a QMS, why use a standard, inside and outside benefits and risk-based thinking, with a button to open the case file of seven cases."

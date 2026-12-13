@@ -12,6 +12,7 @@ tags: ["Campaign", "Art direction", "Marketing"]
 featured: false
 order: 0
 draft: true
+added: 2026-09-29T18:14:17.000Z
 ---
 
 > Replace this file with a real campaign. The `results` array renders into the

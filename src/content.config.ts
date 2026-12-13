@@ -17,6 +17,8 @@ const common = ({ image }: { image: () => any }) => ({
   /** Position on the homepage when featured; lower comes first. */
   featuredOrder: z.number().optional(),
   draft: z.boolean().default(false),
+  /** When the entry went up on the site. Drives the Latest carousel on /work. */
+  added: z.coerce.date().optional(),
   /** Lower sorts first within a year. */
   order: z.number().default(0),
   /** Self-hosted tracks. `src` is a path under public/, e.g. "/audio/foo/track.mp3". */

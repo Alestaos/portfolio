@@ -11,6 +11,7 @@ tags: ["Video","Short-form","Christmas","Event","Toys"]
 featured: false
 order: 2
 draft: false
+added: 2026-12-06T12:31:50.000Z
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/toymaster-santa-day/01.mp4
     poster: ../../assets/projects/toymaster-santa-day/posters/01.jpg

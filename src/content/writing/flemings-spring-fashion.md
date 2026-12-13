@@ -11,6 +11,7 @@ tags: ["Campaign", "Social media", "Fashion", "Art direction"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-01T19:00:11.000Z
 gallery:
   - src: ../../assets/projects/flemings-spring-fashion/01-spring-fashion.png
     alt: "Spring Fashion ad — model in a denim shirt and jeans."

@@ -11,6 +11,7 @@ tags: ["Print", "Brochure", "Partnerships", "B2B"]
 featured: false
 order: 1
 draft: false
+added: 2026-10-28T12:45:38.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-cafe-partnerships/01-front-cover.jpg
     alt: "Front cover — 'Crafted Connections' in gold capitals over a warm café window scene: a dark leather handbag, a vase of dried flowers and a latte in a Beara Beara branded leather sleeve."

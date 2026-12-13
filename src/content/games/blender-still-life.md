@@ -15,6 +15,7 @@ featured: true
 featuredOrder: 2
 order: 0
 draft: false
+added: 2026-10-26T17:43:41.000Z
 gallery:
   - src: ../../assets/projects/blender-still-life/01-final-render.png
     alt: "Full final render of the still life. A tall blue glass bottle stands behind an orange, with a white mug to its right, a knife across the front of a wooden board, and a striped cloth draped over the board's left edge."

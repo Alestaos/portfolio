@@ -11,6 +11,7 @@ tags: ["Web design", "UI", "UX", "Mockup", "Concept"]
 featured: false
 order: -4
 draft: false
+added: 2026-11-22T11:38:09.000Z
 gallery:
   - src: ../../assets/projects/sqt-insights-mockup/01-top.jpg
     alt: "Top of the mockup — the existing SQT header and navigation, a green hero with 'Knowledge That Develops Real Capability' and 'Featured SQT Insights', two featured cards labelled Featured Industry Article and Featured Learning Guide, an Explore by Topic row of filter pills, and Latest Insights cards for Article, Tutor Insights and Industry Trends and Updates."

@@ -11,6 +11,7 @@ tags: ["Concept", "Photo manipulation", "Sportswear", "Promo"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-03T09:59:18.000Z
 gallery:
   - src: ../../assets/projects/flemings-nike-break-your-barriers/01-break-your-barriers.jpg
     alt: "Full promo — a runner mid-stride in front of a grey concrete wall, with jagged shards of glass lit in electric teal exploding outwards behind and around him, 'Break Your Barriers' in bold navy capitals on the right, and the Nike swoosh at bottom right."

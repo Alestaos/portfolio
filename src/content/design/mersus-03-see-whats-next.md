@@ -12,6 +12,7 @@ tags: ["Social media", "VR", "Photo manipulation", "Compositing"]
 featured: false
 order: 3
 draft: false
+added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-03-see-whats-next/01-see-whats-next.jpg
     alt: "See What's Next post — the headset's front panel shows a sunlit virtual office where avatars in headsets sit together in a meeting."

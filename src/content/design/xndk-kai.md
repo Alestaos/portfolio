@@ -11,6 +11,7 @@ tags: ["Photo manipulation", "Music", "Promo", "Coursework"]
 featured: false
 order: 4
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/xndk-kai/01-kai-promo.jpg
     alt: "Kai promo — a steel-blue portrait of Kai in a heavy scarf, torn across the lower face to reveal warmer skin tones beneath, with 'X N D K' at top left and 'Kai' in cyan script."

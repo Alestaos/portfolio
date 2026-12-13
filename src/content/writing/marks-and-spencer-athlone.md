@@ -11,6 +11,7 @@ tags: ["Video","Short-form","Social media","Retail","Fundraising"]
 featured: false
 order: 0
 draft: false
+added: 2026-12-06T12:31:50.000Z
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/marks-and-spencer-athlone/01.mp4
     poster: ../../assets/projects/marks-and-spencer-athlone/posters/01.jpg

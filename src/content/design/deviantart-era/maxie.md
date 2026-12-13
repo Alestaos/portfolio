@@ -2,6 +2,7 @@
 title: "Maxie"
 summary: "Maxie, my childhood border collie, on the patio beside a ball: a lightly edited snapshot."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/maxie_by_neoandroid_djmhzz-pre.jpg
 coverAlt: "Maxie, a black and white border collie, standing on a concrete patio and looking at the camera, with a white ball to one side and a metal mat in the foreground."
 client: "Personal project"

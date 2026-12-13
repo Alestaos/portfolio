@@ -11,6 +11,7 @@ tags: ["Social media", "Photo manipulation", "Music", "Coursework"]
 featured: false
 order: 6
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/xndk-social-media/01-demi.jpg
     alt: "Square Demi post — a tight crop of her torn-paper portrait, with 'Demi' in pink script above a bold 'XNDK' wordmark."

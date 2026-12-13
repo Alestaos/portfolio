@@ -12,6 +12,7 @@ tags: ["Print", "Packaging", "Illustration", "Branding"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-02T19:33:02.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-gift-card/01-front.png
     alt: "Gift card front — leather-textured card with a gold inset border, 'Handcrafted leather bags, est. 2012', the Beara Beara logo, 'Gift Card' in gold serif capitals, an illustrated satchel with a brass clasp, and a 'Handcrafted with care' seal."

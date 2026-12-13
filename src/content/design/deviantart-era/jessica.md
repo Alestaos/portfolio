@@ -2,6 +2,7 @@
 title: "Jessica"
 summary: "Jessica, my childhood German shepherd, photographed in low light and edited warm and grainy with a letterboxed frame."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/jessica_by_neoandroid_dkl1wr-pre.jpg
 coverAlt: "Jessica, a German shepherd, lying down in dim light and looking towards the camera, with warm, grainy colour and black bars above and below."
 client: "Personal project"

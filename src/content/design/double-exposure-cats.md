@@ -11,6 +11,7 @@ tags: ["Double exposure", "Photo manipulation", "Lighting", "Experiment"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/double-exposure-cats/01-cat-misty-forest.jpg
     alt: "A grey cat with amber eyes, its head dissolving upwards into a cold, misty pine forest."

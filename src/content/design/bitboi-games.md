@@ -11,6 +11,7 @@ tags: ["Logo", "Branding", "Mascot", "Gaming"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/bitboi-games/01-main-logo.jpg
     alt: "Main logo — the BitBoi robot mascot waving next to an orange 'BitBoi Games' wordmark."

@@ -11,6 +11,7 @@ tags: ["Social media", "Black Friday", "Electronics", "Retail"]
 featured: false
 order: 0
 draft: false
+added: 2026-12-06T11:44:52.000Z
 ---
 
 ## The post

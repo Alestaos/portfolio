@@ -11,6 +11,7 @@ tags: ["Print", "Flyer", "Outreach", "Brand"]
 featured: false
 order: 3
 draft: false
+added: 2026-10-28T12:45:38.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-a5-flyer/01-front.jpg
     alt: "Flyer front — leather bags in front of Westminster and Big Ben, with 'Handmade Leather Bags', 'Timeless Design, Crafted To Last', 'Est. 2012' and a small gold QR code in the corner."

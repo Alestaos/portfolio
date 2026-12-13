@@ -10,6 +10,7 @@ tags: ["Music", "AI music", "Suno", "Game concept", "Background music"]
 featured: false
 order: 6
 draft: false
+added: 2026-12-06T09:58:26.000Z
 audio:
   - src: /audio/wisdom-of-the-ancients/lucans-overture.mp3
     title: "Lúcán's Overture"

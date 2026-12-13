@@ -11,6 +11,7 @@ tags: ["Print", "Brochure", "Partnerships", "B2B"]
 featured: false
 order: 2
 draft: false
+added: 2026-10-28T12:45:38.000Z
 gallery:
   - src: ../../assets/projects/beara-beara-hotel-partnerships/01-front-cover-option-1.jpg
     alt: "Front cover, option 1 — 'Crafted Connections' in gold over a hotel reception scene: leather bags on stepped marble plinths, a miniature hotel building, an olive branch and a brass bell."

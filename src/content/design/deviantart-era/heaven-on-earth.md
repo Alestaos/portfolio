@@ -2,6 +2,7 @@
 title: "Heaven on Earth"
 summary: "An early website layout concept: illustrated angel artwork, a script logotype, a cloudy sky backdrop and a framed content panel."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/heaven2.png
 coverAlt: "A website layout mock-up: a cloudy blue and white sky, a \"Heaven on Earth\" script logo at top left, an anime angel with blue wings seated in the centre, and a dark blue content panel on the right with an under-construction message signed Neo Android aka Stuart."
 client: "Personal project"

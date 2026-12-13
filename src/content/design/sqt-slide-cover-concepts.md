@@ -11,6 +11,7 @@ tags: ["Presentation design", "Branding", "Layout", "Concept"]
 featured: false
 order: -6
 draft: false
+added: 2026-12-06T10:56:20.000Z
 gallery:
   - src: ../../assets/projects/sqt-slide-cover-concepts/option-b-intersecting-geometry.jpg
     alt: "Option B: the SQT logo and course title on dark green at left, with angled translucent green planes cutting across a photo of a meeting room."

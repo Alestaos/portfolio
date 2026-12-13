@@ -12,6 +12,7 @@ tags: ["Social media", "VR", "Photo manipulation", "Avatars"]
 featured: false
 order: 2
 draft: false
+added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-02-training-reimagined/01-real-and-avatar.jpg
     alt: "Training Reimagined post — the real employee at the top and his mirrored cartoon avatar at the bottom, both wearing VR headsets, joined by a pixel-glitch band in cyan."

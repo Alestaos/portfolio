@@ -15,6 +15,7 @@ featured: true
 featuredOrder: 0
 order: -5
 draft: false
+added: 2026-12-13T11:01:00.000Z
 itchUrl: https://alestaos.itch.io/potion-panic-beta-1
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/potion-panic-beta/02.mp4

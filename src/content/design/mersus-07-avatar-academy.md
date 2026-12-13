@@ -12,6 +12,7 @@ tags: ["Social media", "VR", "Illustration", "Product marketing"]
 featured: false
 order: 7
 draft: false
+added: 2026-10-02T20:32:06.000Z
 gallery:
   - src: ../../assets/projects/mersus-07-avatar-academy/01-gradient.jpg
     alt: "Avatar Academy banner with a navy background fading to teal at the bottom."

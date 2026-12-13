@@ -11,6 +11,7 @@ tags: ["Infographic", "LinkedIn", "B2B", "Content marketing"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-02T20:58:35.000Z
 gallery:
   - src: ../../assets/projects/mersus-vr-benefits-infographic/01-four-benefits.jpg
     alt: "Full infographic — an intro on how Mersus and Avatar Academy help organisations prepare employees for real-world scenarios, then four numbered benefits along a winding cyan path: 1 Accelerated Learning (training time cut by 40–60%), 2 Increased Retention (knowledge retention up by 80%), 3 Enhanced Safety (hazardous training made risk-free), and 4 Cost Efficient (savings on travel, equipment and instructors)."

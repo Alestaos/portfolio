@@ -2,6 +2,7 @@
 title: "Play Time"
 summary: "A pod of dolphins under water, edited in cool blues with a heavy canvas texture and a script title."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/play_time_by_neoandroid_dpd3od-375w-2x.jpg
 coverAlt: "Three dolphins swimming under water in cool blue light, with a heavy canvas texture over the image and \"Play Time\" in white script."
 client: "Personal project"

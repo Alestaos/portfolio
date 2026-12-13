@@ -12,6 +12,7 @@ tags: ["Social media", "Content marketing", "VR", "Templates"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-02T20:50:42.000Z
 gallery:
   - src: ../../assets/projects/mersus-organic-social/01-vr-evolution.jpg
     alt: "Virtual Reality Evolution post — 'From the Sensorama to AI-driven Virtual Learning Environments, VR has transformed how we train, learn, and experience the world! Read more at mersus.io', with an angled frame and an Avatar Academy tag."

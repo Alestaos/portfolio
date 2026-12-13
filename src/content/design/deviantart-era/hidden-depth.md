@@ -2,6 +2,7 @@
 title: "Hidden Depth"
 summary: "A celebrity photo signature split into framed panels, mixing warm portraits with a teal feather texture and flowing script."
 year: 2011
+added: 2026-10-18T15:23:15.000Z
 cover: ../../../assets/projects/deviantart-era/jessicaalba.gif
 coverAlt: "Wide banner of four framed panels with white borders: teal feather textures and warm close-up portraits of a woman, with \"Hidden Depth\" in flowing script and \"Neo Android\"."
 client: "Personal project"

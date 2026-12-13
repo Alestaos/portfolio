@@ -37,6 +37,7 @@ gallery:
   - src: ../../assets/projects/harbour-paid/10-recap.jpg
     alt: "End-of-campaign recap creative with results callout."
 draft: true
+added: 2026-09-30T17:36:27.000Z
 ---
 
 > This is a reference example, not live content — see the note at the bottom

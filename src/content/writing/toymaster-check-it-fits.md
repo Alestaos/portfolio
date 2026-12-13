@@ -12,6 +12,7 @@ tags: ["Event", "Social media", "Print", "Multi-format"]
 featured: false
 order: 0
 draft: false
+added: 2026-10-02T19:11:54.000Z
 externalUrl: "https://www.flemingsofmonaghan.com/blogs/events-1/is-your-childs-car-seat-fitted-safely-rsa-experts-are-coming-to-flemings-department-store"
 gallery:
   - src: ../../assets/projects/toymaster-check-it-fits/01-square-feed.jpg

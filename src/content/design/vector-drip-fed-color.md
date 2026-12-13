@@ -12,6 +12,7 @@ tags: ["Vector", "Illustration", "Album art", "Geometric"]
 featured: false
 order: 2
 draft: false
+added: 2026-10-03T09:52:48.000Z
 gallery:
   - src: ../../assets/projects/vector-drip-fed-color/01-album-art.jpg
     alt: "Full artwork — diagonal pink and white stripes from both top corners meet in a woven tartan pattern, pointing down to a faceted hexagonal gem in gold, slate blue and black on a dark maroon ground, titled 'Drip Fed Color' beneath."
