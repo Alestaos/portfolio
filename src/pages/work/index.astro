@@ -2,7 +2,10 @@
 import Base from '../../layouts/Base.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 import ProjectGrid from '../../components/ProjectGrid.astro';
-import { archive, getAllWork, getArchive, disciplines } from '../../lib/collections';
+import { Image } from 'astro:assets';
+import { getEntry } from 'astro:content';
+import nowImage from '../../assets/projects/potion-panic-beta/03-portal-in-play.webp';
+import { archive, getAllWork, getArchive, disciplines, hrefFor } from '../../lib/collections';
 import { pageSchema } from '../../lib/schema';
 
 const work = await getAllWork();
@@ -11,6 +14,21 @@ const archived = await getArchive();
 const archiveHighlights = archived
   .filter((entry) => entry.data.archive!.showcase)
   .sort((a, b) => a.data.archive!.showcase! - b.data.archive!.showcase!);
+
+// The "Now" card beside the intro. Update the role lines when they change, and point
+// `latestSlug` at whichever post should be shown off.
+const now = {
+  role: 'Multimedia Content Developer',
+  employer: 'SQT Training',
+  study: 'MSc Game Development & XR',
+  latestSlug: 'potion-panic-beta',
+  // A different shot from the post's cover, which already leads the Games grid below.
+  image: nowImage,
+  imageAlt:
+    'Potion Panic in play: the hooded wizard near a window, with a swirling blue and white portal filling the arched doorway beside them.',
+};
+const latest = await getEntry('games', now.latestSlug);
+if (!latest) throw new Error(`Now card: no games entry called ${now.latestSlug}`);
 
 const sections = [
   { ...disciplines.games, entries: work.games },
@@ -25,15 +43,64 @@ const sections = [
   schema={pageSchema('Work', '/work', 'Marketing campaigns, social and video content, graphic design, and 3D and XR projects by Stuart May.', 'CollectionPage')}
 >
   <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
-    <header class="mb-20 max-w-2xl" data-intro>
-      <h1 class="text-4xl sm:text-5xl">Work</h1>
-      <p class="mt-5 text-lg leading-relaxed text-(--color-muted)">
-        Grouped by discipline. Marketing is in-house work for the brands I've worked with:
-        campaigns, social content and video. Design mixes client pieces with coursework from my
-        UCD Graphic Design diploma and degree, plus a few personal experiments, with my earliest
-        work kept in its own archive. Games and XR covers
-        my 3D and interactive work.
-      </p>
+    <header class="mb-20 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">
+      <div class="max-w-2xl" data-intro>
+        <h1 class="text-4xl sm:text-5xl">Work</h1>
+        <p class="mt-5 text-lg leading-relaxed text-(--color-muted)">
+          Grouped by discipline. Games and XR covers my 3D and interactive work. Marketing is
+          in-house work for the brands I've worked with: campaigns, social content and video.
+          Design mixes client pieces with coursework from my UCD Graphic Design diploma and degree,
+          plus a few personal experiments, with my earliest work kept in its own archive.
+        </p>
+      </div>
+
+      <aside
+        aria-labelledby="now-heading"
+        data-intro
+        data-delay="2"
+        data-discipline="games"
+        class="glass group relative w-full max-w-md overflow-hidden rounded-2xl lg:max-w-none"
+      >
+        <a href={hrefFor(latest)} class="relative block aspect-16/10 overflow-hidden bg-(--color-ink)">
+          <Image
+            src={now.image}
+            alt={now.imageAlt}
+            widths={[400, 800]}
+            sizes="(min-width: 1024px) 320px, (min-width: 448px) 448px, 100vw"
+            loading="eager"
+            class="h-full w-full object-cover transition-transform duration-700 ease-(--ease-out-expo) group-hover:scale-[1.04]"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-(--color-void) via-transparent to-transparent opacity-90"
+            aria-hidden="true"
+          />
+          <span class="accent-bg absolute top-3 left-3 rounded-full px-3 py-1 text-xs font-semibold tracking-wider text-(--color-void) uppercase">
+            Latest
+          </span>
+          <span class="absolute right-4 bottom-3 left-4 text-lg leading-snug font-medium">
+            {latest.data.title} <span class="accent-text" aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <div class="flex gap-4 px-5 py-5">
+          <span class="accent-bg w-1 shrink-0 self-stretch rounded-full" aria-hidden="true" />
+          <div>
+            <p id="now-heading" class="accent-text flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase">
+              <span class="now-dot accent-bg inline-block size-2 rounded-full" aria-hidden="true" />
+              Now
+            </p>
+            <p class="mt-2 font-medium">{now.role}</p>
+            <p class="text-sm text-(--color-muted)">{now.employer}</p>
+            <p class="mt-2 font-medium">{now.study}</p>
+            <a
+              href="/about#contact"
+              class="mt-5 inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm font-medium transition-colors hover:border-white/40 hover:bg-white/5"
+            >
+              Get in touch <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </aside>
     </header>
 
     <div class="flex flex-col gap-24">

@@ -313,3 +313,11 @@
 [data-stagger] > *:nth-child(4) { --delay: 210ms; }
 [data-stagger] > *:nth-child(5) { --delay: 280ms; }
 [data-stagger] > *:nth-child(n + 6) { --delay: 350ms; }
+
+/* "Now" card on /work: a slow pulse on the status dot. */
+@keyframes now-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--card-accent, var(--color-accent)) 60%, transparent); }
+  50% { box-shadow: 0 0 0 6px transparent; }
+}
+.now-dot { animation: now-pulse 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .now-dot { animation: none; } }
