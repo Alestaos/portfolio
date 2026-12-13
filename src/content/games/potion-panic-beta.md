@@ -11,7 +11,8 @@ teamSize: 1
 status: "in-development"
 course: "MSc Computing (Games & XR), Software Engineering 1"
 tags: ["Unreal Engine", "Blueprints", "C++", "Game development", "Playtesting", "Coursework"]
-featured: false
+featured: true
+featuredOrder: 0
 order: -5
 draft: false
 itchUrl: https://alestaos.itch.io/potion-panic-beta-1
@@ -29,9 +30,6 @@ gallery:
   - src: ../../assets/projects/potion-panic-beta/01-potion-brewed.webp
     alt: "A green bubbling potion bottle pops up with the words 'Potion of Explosive Flatulence' over the purple-lit cauldron, with framed Score 140 and Time 82 panels at the top."
     caption: "The 'potion brewed' popup, added after Tim's playtest."
-  - src: ../../assets/projects/potion-panic-beta/04-wizard-retargeted.webp
-    alt: "A hooded wizard in a purple and blue robe standing on the wooden floor among coloured ingredient spheres, with a 'Pickled Eyeball' label."
-    caption: "The new wizard in game for the first time, after retargeting, before the ingredients got their models."
 ---
 
 ## What it is
