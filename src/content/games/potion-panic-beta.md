@@ -23,13 +23,13 @@ videos:
 gallery:
   - src: ../../assets/projects/potion-panic-beta/02-room-in-play.webp
     alt: "The wizard by the bed, looking across the room to the fireplace and the cauldron on its ring of purple-lit stones, under a stone ceiling."
-    caption: "The smaller room, with the ceiling Tim asked for and the lighting pass."
+    caption: "The smaller room, with the ceiling my playtester asked for and the lighting pass."
   - src: ../../assets/projects/potion-panic-beta/03-portal-in-play.webp
     alt: "The wizard near a window, with a swirling blue and white portal filling the arched doorway in the brick wall beside them."
     caption: "The portal in the doorway, made with my own material."
   - src: ../../assets/projects/potion-panic-beta/01-potion-brewed.webp
     alt: "A green bubbling potion bottle pops up with the words 'Potion of Explosive Flatulence' over the purple-lit cauldron, with framed Score 140 and Time 82 panels at the top."
-    caption: "The 'potion brewed' popup, added after Tim's playtest."
+    caption: "The 'potion brewed' popup, added after the first playtest."
 ---
 
 ## What it is
@@ -61,24 +61,24 @@ bug in it.
 
 ## Playtesting
 
-Tim played it on 5 December. He finished his first round and found the win "satisfying", but in
-the second round he walked into an ingredient and kicked it clean out of the room, then did the
-same to the second one. With no way to reset, the round couldn't be finished. He also found the
-cauldron hard to get close enough to, missed any feedback when a potion was made, and said the
-scene felt static.
+My playtester played it on 5 December. They finished their first round and found the win
+"satisfying", but in the second round they walked into an ingredient and kicked it clean out of
+the room, then did the same to the second one. With no way to reset, the round couldn't be
+finished. They also found the cauldron hard to get close enough to, missed any feedback when a
+potion was made, and said the scene felt static.
 
-From his notes I:
+From their notes I:
 
 - let the player walk through dropped ingredients instead of kicking them,
-- added the C++ class that sends lost ingredients home (his idea),
+- added the C++ class that sends lost ingredients home (their idea),
 - made the cauldron's catchment area bigger,
 - added the potion popup, the sound and the ceiling, and did a lighting pass.
 
-He retested on 7 December. Nearly everything from the first session was fixed, and he gave it
-4 out of 5 and said he'd play again. The stones round the cauldron were still fiddly, but the
+They retested on 7 December. Nearly everything from the first session was fixed, and they gave
+it 4 out of 5 and said they'd play again. The stones round the cauldron were still fiddly, but the
 build was feature-frozen by then, so I parked them.
 
-**Limits:** there was one tester, and he wasn't a cold tester. With more time I'd test with two or
+**Limits:** there was one tester, and they weren't a cold tester. With more time I'd test with two or
 three people who'd never seen the game.
 
 ## Known issues
@@ -108,7 +108,7 @@ three people who'd never seen the game.
 - **Epic Games:** the Third Person template and Level Prototyping content.
 - **AI use** (the module allowed open use, and every use was logged):
   - **Claude** compared wizard models and gave me steps for retargeting, ingredient respawn,
-    the interface and the HUD. It sorted Tim's feedback by priority and wrote the C++ class.
+    the interface and the HUD. It sorted the playtest feedback by priority and wrote the C++ class.
   - **ChatGPT** regenerated the HUD frames from my Illustrator concept after the file got
     corrupted, made the five placeholder potion bottles from my prompts, and put the menu image
     together.
