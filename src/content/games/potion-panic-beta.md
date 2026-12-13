@@ -2,8 +2,8 @@
 title: "Potion Panic — Beta"
 summary: "The Beta of Potion Panic: a real wizard, real ingredients, a lit and furnished room, sound and music, my first C++ class, and changes from two rounds of playtesting."
 year: 2026
-cover: ../../assets/projects/potion-panic-beta/01-potion-brewed.webp
-coverAlt: "Potion Panic in play: a blue potion bottle pops up with the words 'Potion of Unwanted Visions' in front of a purple-lit cauldron, with framed Score 70 and Time 105 panels at the top."
+cover: ../../assets/projects/potion-panic-beta/00-wizard-and-hud.webp
+coverAlt: "Potion Panic in play: the hooded blue wizard seen from behind in a brick room lit by a fireplace, with a cauldron on purple-glowing stones, framed Score 0 and Time 111 panels at the top and a parchment order for a Potion of Unwanted Visions on the right."
 role: "Solo developer (coursework)"
 engine: "Unreal Engine 5"
 platforms: ["Windows"]
@@ -20,18 +20,18 @@ videos:
     poster: ../../assets/projects/potion-panic-beta/posters/gameplay.webp
     caption: "A full round of the Beta, from the first order to the win screen (no sound)."
 gallery:
-  - src: ../../assets/projects/potion-panic-beta/02-room-lit.webp
-    alt: "Unreal editor view of the finished room: a cauldron on a ring of stones in the middle of a wooden floor, a fireplace, a window, a painting and a bed against brick walls under a stone ceiling."
-    caption: "The room after the lighting pass, with the ceiling Tim asked for."
+  - src: ../../assets/projects/potion-panic-beta/02-room-in-play.webp
+    alt: "The wizard by the bed, looking across the room to the fireplace and the cauldron on its ring of purple-lit stones, under a stone ceiling."
+    caption: "The smaller room, with the ceiling Tim asked for and the lighting pass."
   - src: ../../assets/projects/potion-panic-beta/03-portal-in-play.webp
-    alt: "In play: the hooded wizard by the cauldron, with a swirling blue and white portal in the doorway behind, under the framed Score 150 and Time 75 panels."
-    caption: "The restyled HUD, with framed score and timer panels."
+    alt: "The wizard near a window, with a swirling blue and white portal filling the arched doorway in the brick wall beside them."
+    caption: "The portal in the doorway, made with my own material."
+  - src: ../../assets/projects/potion-panic-beta/01-potion-brewed.webp
+    alt: "A blue potion bottle pops up with the words 'Potion of Unwanted Visions' in front of a purple-lit cauldron, with framed Score 70 and Time 105 panels at the top."
+    caption: "The 'potion brewed' popup, added after Tim's playtest. Taken from my screencast."
   - src: ../../assets/projects/potion-panic-beta/04-wizard-retargeted.webp
     alt: "A hooded wizard in a purple and blue robe standing on the wooden floor among coloured ingredient spheres, with a 'Pickled Eyeball' label."
     caption: "The new wizard in game for the first time, after retargeting, before the ingredients got their models."
-  - src: ../../assets/projects/potion-panic-beta/05-portal-doorway.webp
-    alt: "Close-up in the editor of a swirling blue, purple and white portal filling an arched doorway in a brick wall."
-    caption: "The portal in the doorway, made with my own material."
 ---
 
 ## What it is

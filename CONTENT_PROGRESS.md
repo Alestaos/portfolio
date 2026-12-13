@@ -74,12 +74,13 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   links to its itch.io page (`itchUrl`) and has a muted gameplay clip on Blob
   (`videos/potion-panic-{alpha,beta}/01.mp4`). Copy comes from the Alpha and Beta Readmes,
   playtest brief and AI log in `course-work-assistant/modules/SWREC9005`, so it isn't in
-  Stuart's own words yet. Stills: Alpha frames from `Videos/Alpha/2026-11-21 12-18-17.mp4`
-  (editor viewport cropped clear of the webcam); Beta frames from `OneDrive/Masters/SE1/Beta/Beta
-  Movie (compressed).mp4` 0:21–1:43 (cropped to 1504×846 to drop the webcam, which also cuts the
-  order scroll), plus `beta-screenshots/2026-12-05` and the UE5 Handbook images. Menu image is
-  `Downloads/Potion Panic 2.png` (the version that says "Lose 5 points", matching the game).
-  Clips are muted because the recordings may carry Stuart's narration.
+  Stuart's own words yet. Covers and in-play stills were captured by Claude by running the shipped
+  builds (`OneDrive/Masters/SE1/Alpha/Windows` and `Beta/Beta 5th Dec Shipping/Windows`) windowed
+  at 1600×900 and grabbing the client area with a DPI-aware PowerShell script. Walking around blind
+  was impractical, so the in-play shots are camera turns from the spawn point. The Alpha's
+  wrong-ingredient and win frames and the Beta's potion popup still come from Stuart's recordings
+  (webcam cropped out). Menu image is `Downloads/Potion Panic 2.png` (the version that says "Lose 5
+  points", matching the game). Clips are muted because the recordings may carry Stuart's narration.
 - **Animatics live** (2026-12-06): Project Veilwake and Feeding the Lions merged from
   `post/project-veilwake` and set live at Stuart's request, before marking. Their copy is still
   Claude's draft from the storyboards (not yet rewritten in Stuart's voice), and the "What I

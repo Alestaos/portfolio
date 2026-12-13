@@ -3,7 +3,7 @@ title: "Potion Panic — Alpha"
 summary: "The Alpha of Potion Panic, my first Unreal Engine 5 game: race the clock as the world's least-qualified wizard, carrying ingredients to the cauldron to fill potion orders."
 year: 2026
 cover: ../../assets/projects/potion-panic-alpha/01-gameplay.webp
-coverAlt: "Third-person view of the grey Unreal mannequin in a walled room with a wooden floor, surrounded by coloured ingredient spheres, with the score, timer and the order for a Potion of Explosive Flatulence in white text at the top left."
+coverAlt: "Third-person view of the grey Unreal mannequin in a walled room with a wooden floor under a blue sky, with coloured ingredient spheres and a cauldron behind it, and the score, timer and the order for a Potion of Unwanted Visions in white text at the top left."
 role: "Solo developer (coursework)"
 engine: "Unreal Engine 5"
 platforms: ["Windows"]
