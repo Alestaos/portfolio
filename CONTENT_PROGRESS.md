@@ -15,9 +15,10 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 ### Open items / likely next steps
 - **Now card + Latest carousel** (2026-12-13): /work has a "Now" card beside the intro (role,
   MSc, Get in touch), set in the `now` object at the top of `src/pages/work/index.astro`. Its picture
-  is a CSS-only carousel of five posts, taking turns across sections in page order (Games, Marketing,
-  Design) and using each section's own ordering (`getLatest`), so SQT leads Marketing. An upload-date
-  version was dropped: Stuart wants "latest" to mean his most recent work. It pauses only for keyboard
+  is a CSS-only carousel of Stuart's hand-picked five (`now.latest`): Beta, SQT ISO email, SQT slide
+  covers, Bouncing Balls, Still Life. Rule from Stuart: in Marketing and Design the newest work is
+  always the current employer's unless he says otherwise (SuperValu, Flemings, Mersus etc. were
+  uploaded later but are older). It pauses only for keyboard
   focus; hover and mouse-click focus used to freeze it. `imageOverrides` swaps a slide's picture where
   its cover already leads a grid (Potion Panic Beta uses the portal shot).
 - **Marketing order** (2026-12-06, Stuart): grouped by employer, most recent role first: SQT Training,

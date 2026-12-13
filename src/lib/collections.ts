@@ -151,24 +151,6 @@ export async function getArchive() {
 export const periodFor = (entry: WorkEntry) =>
   'archive' in entry.data && entry.data.archive ? entry.data.archive.period : String(entry.data.year);
 
-/**
- * The most recent work across disciplines, taking turns in page order (Games & XR,
- * Marketing, Design) and using each section's own most-recent-first ordering, so the
- * current employer leads Marketing.
- */
-export async function getLatest(limit = 5) {
-  const { design, games, writing } = await getAllWork();
-  const queues = [games, writing, design].map((list) => [...list]);
-  const picked: WorkEntry[] = [];
-  while (picked.length < limit && queues.some((q) => q.length)) {
-    for (const q of queues) {
-      const next = q.shift();
-      if (next && picked.length < limit) picked.push(next);
-    }
-  }
-  return picked;
-}
-
 export async function getAllWork() {
   const [design, games, writing] = await Promise.all([
     getWork('design'),

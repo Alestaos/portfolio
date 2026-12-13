@@ -4,7 +4,8 @@ import SectionHeading from '../../components/SectionHeading.astro';
 import ProjectGrid from '../../components/ProjectGrid.astro';
 import { Image } from 'astro:assets';
 import nowImage from '../../assets/projects/potion-panic-beta/03-portal-in-play.webp';
-import { archive, getAllWork, getArchive, getLatest, disciplines, hrefFor, type WorkCollection } from '../../lib/collections';
+import { getEntry } from 'astro:content';
+import { archive, getAllWork, getArchive, disciplines, hrefFor, type WorkCollection } from '../../lib/collections';
 import { pageSchema } from '../../lib/schema';
 
 const work = await getAllWork();
@@ -16,12 +17,21 @@ const archiveHighlights = archived
 
 // The "Now" card beside the intro. Update the role lines when they change, and point
 // `latestSlug` at whichever post should be shown off.
-// The "Now" card beside the intro. Update the role lines when they change. The carousel
-// takes the most recent posts from each section in turn (see getLatest).
+// The "Now" card beside the intro. Update the role lines when they change.
+// `latest` is Stuart's own pick for the carousel, in order. In Marketing and Design the
+// newest work is always the current employer's unless he says otherwise; older clients
+// were uploaded later, so upload order doesn't count.
 const now = {
   role: 'Multimedia Content Developer',
   employer: 'SQT Training',
   study: 'MSc Game Development & XR',
+  latest: [
+    ['games', 'potion-panic-beta'],
+    ['writing', 'sqt-iso-transition-email'],
+    ['design', 'sqt-slide-cover-concepts'],
+    ['games', 'blender-bouncing-balls'],
+    ['games', 'blender-still-life'],
+  ] as const,
 };
 // Swap in a different shot where a post's cover already leads its grid below.
 const imageOverrides: Record<string, { src: ImageMetadata; alt: string }> = {
@@ -30,7 +40,14 @@ const imageOverrides: Record<string, { src: ImageMetadata; alt: string }> = {
     alt: 'Potion Panic in play: the hooded wizard near a window, with a swirling blue and white portal filling the arched doorway beside them.',
   },
 };
-const latest = (await getLatest(5)).map((entry) => ({
+const latestEntries = await Promise.all(
+  now.latest.map(async ([collection, slug]) => {
+    const entry = await getEntry(collection, slug);
+    if (!entry) throw new Error(`Now card: no ${collection} entry called ${slug}`);
+    return entry;
+  }),
+);
+const latest = latestEntries.map((entry) => ({
   entry,
   href: hrefFor(entry),
   label: disciplines[entry.collection as WorkCollection].label,
