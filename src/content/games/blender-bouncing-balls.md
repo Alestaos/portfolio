@@ -42,7 +42,7 @@ footage as reference.
 
 ## The reference footage
 
-The only bouncy ball we could find was a spiky massage ball, so Tim threw it while I filmed at
+The only bouncy ball to hand was a spiky massage ball, so I had it thrown while I filmed at
 60fps on my phone. Three of the six clips caught a usable bounce, and I picked two with
 contrasting movement. Ball 1 travels away from the camera and hits the wall. Ball 2 comes towards
 the camera, bounces back, then forwards again with quicker bounces.
