@@ -80,7 +80,7 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   was impractical, so the in-play shots are camera turns from the spawn point. The Alpha's
   wrong-ingredient and win frames and the Beta's potion popup still come from Stuart's recordings
   (webcam cropped out). Menu image is `Downloads/Potion Panic 2.png` (the version that says "Lose 5
-  points", matching the game). Clips are muted because the recordings may carry Stuart's narration.
+  points", matching the game). The Alpha clip is muted because the recording may carry Stuart's narration. The Beta clip (`potion-panic-beta/02.mp4`, replacing the muted `01.mp4`) is Stuart's own capture of a full round (`Downloads/Opus.mp4`, 13 Dec), with the game's sound; its popup still and poster come from it too.
 - **Animatics live** (2026-12-06): Project Veilwake and Feeding the Lions merged from
   `post/project-veilwake` and set live at Stuart's request, before marking. Their copy is still
   Claude's draft from the storyboards (not yet rewritten in Stuart's voice), and the "What I

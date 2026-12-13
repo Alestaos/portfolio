@@ -16,9 +16,9 @@ order: 1
 draft: false
 itchUrl: https://alestaos.itch.io/potion-panic-beta-1
 videos:
-  - src: https://alestaosmedia.blob.core.windows.net/videos/potion-panic-beta/01.mp4
+  - src: https://alestaosmedia.blob.core.windows.net/videos/potion-panic-beta/02.mp4
     poster: ../../assets/projects/potion-panic-beta/posters/gameplay.webp
-    caption: "A full round of the Beta, from the first order to the win screen (no sound)."
+    caption: "A full round of the Beta, from the menu to the win screen, with the game's music and sound."
 gallery:
   - src: ../../assets/projects/potion-panic-beta/02-room-in-play.webp
     alt: "The wizard by the bed, looking across the room to the fireplace and the cauldron on its ring of purple-lit stones, under a stone ceiling."
@@ -27,8 +27,8 @@ gallery:
     alt: "The wizard near a window, with a swirling blue and white portal filling the arched doorway in the brick wall beside them."
     caption: "The portal in the doorway, made with my own material."
   - src: ../../assets/projects/potion-panic-beta/01-potion-brewed.webp
-    alt: "A blue potion bottle pops up with the words 'Potion of Unwanted Visions' in front of a purple-lit cauldron, with framed Score 70 and Time 105 panels at the top."
-    caption: "The 'potion brewed' popup, added after Tim's playtest. Taken from my screencast."
+    alt: "A green bubbling potion bottle pops up with the words 'Potion of Explosive Flatulence' over the purple-lit cauldron, with framed Score 140 and Time 82 panels at the top."
+    caption: "The 'potion brewed' popup, added after Tim's playtest."
   - src: ../../assets/projects/potion-panic-beta/04-wizard-retargeted.webp
     alt: "A hooded wizard in a purple and blue robe standing on the wooden floor among coloured ingredient spheres, with a 'Pickled Eyeball' label."
     caption: "The new wizard in game for the first time, after retargeting, before the ingredients got their models."
