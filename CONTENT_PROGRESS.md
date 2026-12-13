@@ -69,9 +69,17 @@ https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
   Insights already has its own concept entry. Copy describes only what's visible in the
   thumbnails. Open: are these pages live on sqt-training.com yet or still in review, and is SQT
   happy for them to be public? (The About Us frame shows "0+ Learners trained" mid-count.)
-- **Potion Panic drafts** (2026-12-06): `games/potion-panic-alpha` and `games/potion-panic-beta`,
-  both `draft: true` with placeholder covers and a to-do checklist each. They're reminders only,
-  so build them out after the Beta is submitted (8 Dec 2026).
+- **Potion Panic live** (2026-12-13): `games/potion-panic-alpha` and `games/potion-panic-beta`,
+  set live at Stuart's request after the Beta was submitted (12 Dec). Grading not confirmed. Each
+  links to its itch.io page (`itchUrl`) and has a muted gameplay clip on Blob
+  (`videos/potion-panic-{alpha,beta}/01.mp4`). Copy comes from the Alpha and Beta Readmes,
+  playtest brief and AI log in `course-work-assistant/modules/SWREC9005`, so it isn't in
+  Stuart's own words yet. Stills: Alpha frames from `Videos/Alpha/2026-11-21 12-18-17.mp4`
+  (editor viewport cropped clear of the webcam); Beta frames from `OneDrive/Masters/SE1/Beta/Beta
+  Movie (compressed).mp4` 0:21–1:43 (cropped to 1504×846 to drop the webcam, which also cuts the
+  order scroll), plus `beta-screenshots/2026-12-05` and the UE5 Handbook images. Menu image is
+  `Downloads/Potion Panic 2.png` (the version that says "Lose 5 points", matching the game).
+  Clips are muted because the recordings may carry Stuart's narration.
 - **Animatics live** (2026-12-06): Project Veilwake and Feeding the Lions merged from
   `post/project-veilwake` and set live at Stuart's request, before marking. Their copy is still
   Claude's draft from the storyboards (not yet rewritten in Stuart's voice), and the "What I
