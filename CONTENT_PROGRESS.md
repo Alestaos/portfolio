@@ -13,6 +13,12 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Now card + Latest carousel** (2026-12-13): /work has a "Now" card beside the intro (role,
+  MSc, Get in touch), set in the `now` object at the top of `src/pages/work/index.astro`. Its picture
+  is a CSS-only carousel of the five newest posts by the new `added` frontmatter date (backfilled
+  from git for every entry). **Give every new post an `added` date** (ISO, e.g. 2026-12-13T12:00:00Z)
+  or it won't appear in the carousel. `imageOverrides` swaps a slide's picture where its cover
+  already leads a grid (Potion Panic Beta uses the portal shot).
 - **Marketing order** (2026-12-06, Stuart): grouped by employer, most recent role first: SQT Training,
   Beara Beara, then Flemings / SuperValu / Toymaster / Expert (one role, one overall brand), then Mersus,
   then M&S Athlone; newest first within a group. Set by marketingEras in src/lib/collections.ts, matched
