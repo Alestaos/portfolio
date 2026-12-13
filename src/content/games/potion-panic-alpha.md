@@ -12,7 +12,7 @@ status: "prototype"
 course: "MSc Computing (Games & XR), Software Engineering 1"
 tags: ["Unreal Engine", "Blueprints", "Game development", "Coursework"]
 featured: false
-order: 2
+order: -4
 draft: false
 itchUrl: https://alestaos.itch.io/potion-panic-alpha
 videos:

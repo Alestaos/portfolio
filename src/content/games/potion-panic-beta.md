@@ -12,7 +12,7 @@ status: "in-development"
 course: "MSc Computing (Games & XR), Software Engineering 1"
 tags: ["Unreal Engine", "Blueprints", "C++", "Game development", "Playtesting", "Coursework"]
 featured: false
-order: 1
+order: -5
 draft: false
 itchUrl: https://alestaos.itch.io/potion-panic-beta-1
 videos:
