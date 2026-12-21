@@ -12,7 +12,7 @@ status: "in-development"
 course: "MSc Computing (Games & XR), 3D Animation Pipeline"
 tags: ["Blender", "Animation", "Previz", "Graph Editor", "Storyboard", "Coursework"]
 featured: false
-order: -1
+order: -6
 draft: false
 videos:
   - src: https://alestaosmedia.blob.core.windows.net/videos/blender-overengineered-cup-of-tea/01.mp4
