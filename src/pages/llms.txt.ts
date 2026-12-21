@@ -17,7 +17,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${site.description}`,
     '',
-    `${site.name} is a multimedia content developer and digital marketer based in Ireland. He has been Multimedia Content Developer at SQT Training (a training provider) since November 2026, after in-house marketing roles at Beara Beara (handcrafted leather bags), Flemings Department Store (including its Toymaster and Expert departments) and Mersus Technologies (VR training). Qualifications: a Bachelor of Business (Hons) in Digital Marketing and a Professional Diploma in Graphic Design; currently studying for an MSc in Computing (Games & XR), with work in Blender, Unity and Unreal Engine.`,
+    `${site.name} is moving into game design and XR development, based in Ireland. He is studying for an MSc in Computing (Games & XR), making games in Unity and Unreal Engine, Blender animation and XR prototypes. Since November 2026 he has been Multimedia Content Developer at SQT Training (a training provider), after in-house marketing roles at Beara Beara (handcrafted leather bags), Flemings Department Store (including its Toymaster and Expert departments) and Mersus Technologies (VR training). Qualifications: a Bachelor of Business (Hons) in Digital Marketing and a Professional Diploma in Graphic Design.`,
     '',
     '## Key pages',
     '',

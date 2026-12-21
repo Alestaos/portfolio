@@ -6,10 +6,10 @@ export const site = {
   name: 'Stuart May',
   url: 'https://alestaos.com',
   /** Used as the <title> suffix and in structured data. */
-  title: 'Stuart May — Digital Marketing, Design & XR Portfolio',
+  title: 'Stuart May — Game Design, XR & 3D Portfolio',
   tagline: 'Digital marketing, graphic design, and 3D & XR work.',
   description:
-    'Stuart May, multimedia content developer and digital marketer in Ireland: email, social and video campaigns, graphic design, and Blender, games and XR work.',
+    'Stuart May, an MSc Games & XR student in Ireland making games, Blender animation and XR prototypes, with a background in graphic design and digital marketing.',
   locale: 'en_GB',
   /**
    * Web3Forms access key for the contact form. Messages are delivered to the

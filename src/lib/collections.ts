@@ -25,7 +25,7 @@ export const disciplines = {
   games: {
     id: 'games',
     label: 'Games & XR',
-    blurb: "3D modelling and interactive projects, including what I'm learning in Blender.",
+    blurb: 'Games, XR concepts and Blender animation from my MSc, with playable builds on itch.io.',
     accent: 'var(--color-games)',
     href: '/games',
   },
