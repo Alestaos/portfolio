@@ -1,0 +1,48 @@
+---
+/** /marketing: the marketing portfolio on its own indexable page, grouped by employer (newest role first). */
+import DisciplinePage, { type Group } from '../../components/DisciplinePage.astro';
+import { disciplines, getWork } from '../../lib/collections';
+
+const entries = await getWork('writing');
+const client = (e: (typeof entries)[number]) => ('client' in e.data ? e.data.client : '');
+
+// Same employer order as /work (marketingEras in lib/collections). First match wins.
+const employers = [
+  { id: 'sqt-training', title: 'SQT Training', blurb: 'Email campaigns and event promotion for a training provider, in my current role.', test: /^SQT Training/ },
+  { id: 'beara-beara', title: 'Beara Beara', blurb: 'Social, paid, email and print for an independent leather bag brand.', test: /^Beara Beara/ },
+  {
+    id: 'flemings',
+    title: 'Flemings Department Store',
+    blurb: 'Campaigns, social and video for Flemings and its Toymaster and Expert departments, plus a SuperValu content project.',
+    test: /^(Flemings|SuperValu|Toymaster|Expert)/,
+  },
+  { id: 'mersus', title: 'Mersus Technologies', blurb: 'LinkedIn content and video for a VR training company.', test: /^Mersus/ },
+  { id: 'marks-and-spencer', title: 'Marks & Spencer Athlone', blurb: 'TikTok and Facebook content for the M&S Athlone store.', test: /^Marks & Spencer/ },
+];
+
+const used = new Set<string>();
+const groups: Group[] = employers.map(({ test, ...g }) => {
+  const list = entries.filter((e) => !used.has(e.id) && test.test(client(e)));
+  list.forEach((e) => used.add(e.id));
+  return { ...g, entries: list };
+});
+const rest = entries.filter((e) => !used.has(e.id));
+if (rest.length) groups.push({ id: 'other', title: 'Other work', entries: rest });
+
+const { note, banner } = disciplines.writing;
+---
+
+<DisciplinePage
+  discipline="writing"
+  eyebrow="Marketing"
+  title="Marketing Portfolio"
+  description="Stuart May's marketing portfolio: email, social, paid and video campaigns for SQT Training, Beara Beara, Flemings, Toymaster, Mersus Technologies and more."
+  intro="In-house marketing for the brands I've worked with, newest role first: email and social campaigns, paid ads, video content and print, each written up with the brief and what I made. Measured results by employer are on the Results page."
+  groups={groups}
+  links={[
+    { label: 'See the results', href: '/results' },
+    { label: 'Get in touch', href: '/about#contact' },
+  ]}
+  note={{ text: note, link: { label: 'Get in touch', href: '/about#contact' } }}
+  banner={{ title: banner.title, detail: banner.detail, link: { label: banner.linkLabel, href: banner.href } }}
+/>

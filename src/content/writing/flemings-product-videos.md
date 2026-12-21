@@ -65,5 +65,5 @@ Short-form product videos I made for Flemings Department Store in 2025.
 - **Fashion:** Lighthouse coats.
 
 More of my Flemings and Toymaster videos have their own posts, including the
-[Kimmon Takeover](/writing/toymaster-kimmon-takeover), [Toy Videos](/writing/toymaster-social-videos),
-[Rolly Toys](/writing/toymaster-rolly-toys) and [Disney Descendants](/writing/toymaster-disney-descendants).
+[Kimmon Takeover](/marketing/toymaster-kimmon-takeover), [Toy Videos](/marketing/toymaster-social-videos),
+[Rolly Toys](/marketing/toymaster-rolly-toys) and [Disney Descendants](/marketing/toymaster-disney-descendants).

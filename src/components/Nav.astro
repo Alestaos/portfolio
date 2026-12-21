@@ -2,8 +2,11 @@
 import { nav, site } from '../config';
 
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+// Archive pages sit under /design, but only the Archive pill should light up there.
+const inArchive = path.startsWith('/design/deviantart-era');
 const isCurrent = (href: string) => {
   const base = href.split('#')[0];
+  if (base === '/design' && inArchive) return false;
   return base === '/' ? path === '/' : path === base || path.startsWith(`${base}/`);
 };
 

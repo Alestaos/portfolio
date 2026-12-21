@@ -1,0 +1,136 @@
+---
+/**
+ * Shared layout for the discipline landing pages (/games, /design, /marketing): one
+ * indexable page per discipline, with its entries split into titled groups.
+ * /work#<discipline> is only an anchor, which search engines can't rank on its own.
+ */
+import Base from '../layouts/Base.astro';
+import SectionHeading from './SectionHeading.astro';
+import ProjectGrid from './ProjectGrid.astro';
+import { disciplines, hrefFor, type WorkCollection, type WorkEntry } from '../lib/collections';
+import { pageSchema } from '../lib/schema';
+import { site } from '../config';
+
+export type Group = { id: string; title: string; blurb?: string; entries: WorkEntry[] };
+type Link = { label: string; href: string };
+
+interface Props {
+  discipline: WorkCollection;
+  eyebrow: string;
+  title: string;
+  description: string;
+  intro: string;
+  groups: Group[];
+  /** Pill buttons under the intro; the first is primary. External links open in a new tab. */
+  links?: Link[];
+  note?: { text: string; link?: Link };
+  banner?: { title: string; detail?: string; link?: Link };
+}
+
+const { discipline, eyebrow, title, description, intro, groups, links = [], note, banner } = Astro.props;
+const sections = groups.filter((g) => g.entries.length);
+const path = disciplines[discipline].href;
+const abs = (p: string) => new URL(p, site.url).href;
+// The first entry shown doubles as the page's share image.
+const lead = sections[0]?.entries[0];
+const isExternal = (href: string) => href.startsWith('http');
+const itemList = {
+  '@type': 'ItemList',
+  '@id': abs(`${path}#list`),
+  name: title,
+  itemListElement: sections
+    .flatMap((s) => s.entries)
+    .map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(hrefFor(e)), name: e.data.title })),
+};
+---
+
+<Base {title} {description} image={lead?.data.cover.src} imageAlt={lead?.data.coverAlt} schema={[...pageSchema(title, path, description, 'CollectionPage'), itemList]}>
+  <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28" data-discipline={discipline}>
+    <header class="mb-16 max-w-3xl" data-intro>
+      <p class="accent-text text-xs font-medium uppercase tracking-[0.16em]">{eyebrow}</p>
+      <h1 class="mt-3 text-4xl sm:text-5xl">{title}</h1>
+      <p class="mt-5 text-lg leading-relaxed text-(--color-muted)">{intro}</p>
+      {
+        links.length > 0 && (
+          <div class="mt-8 flex flex-wrap gap-3">
+            {links.map((link, i) => (
+              <a
+                href={link.href}
+                {...(isExternal(link.href) ? { target: '_blank', rel: 'noopener' } : {})}
+                class:list={[
+                  'rounded-full px-5 py-2.5 text-sm font-medium transition-colors',
+                  i === 0 ? 'glass hover:bg-white/10' : 'border border-white/15 hover:border-white/40 hover:bg-white/5',
+                ]}
+              >
+                {link.label} <span aria-hidden="true">{isExternal(link.href) ? '↗' : '→'}</span>
+              </a>
+            ))}
+          </div>
+        )
+      }
+      {
+        sections.length > 1 && (
+          <nav aria-label="Jump to a section" class="mt-8 flex flex-wrap gap-2">
+            {sections.map((s) => (
+              <a
+                href={`#${s.id}`}
+                class="rounded-full border border-white/12 px-4 py-2 text-sm text-(--color-muted) transition-colors hover:border-white/25 hover:text-(--color-fg)"
+              >
+                {s.title}
+              </a>
+            ))}
+          </nav>
+        )
+      }
+    </header>
+
+    {
+      note && (
+        <p class="glass -mt-4 mb-16 max-w-3xl rounded-2xl px-6 py-4 text-sm leading-relaxed text-(--color-muted)">
+          {note.text}{' '}
+          {note.link && (
+            <a href={note.link.href} class="underline underline-offset-4 hover:text-(--color-fg)">
+              {note.link.label}
+            </a>
+          )}
+        </p>
+      )
+    }
+
+    <div class="flex flex-col gap-24">
+      {
+        sections.map((s) => (
+          <section id={s.id} aria-labelledby={`${s.id}-heading`} class="scroll-mt-28">
+            <SectionHeading id={`${s.id}-heading`} eyebrow={eyebrow} title={s.title} blurb={s.blurb} discipline={discipline} />
+            <ProjectGrid entries={s.entries} />
+          </section>
+        ))
+      }
+    </div>
+
+    {
+      banner && (
+        <div data-reveal class="glass mt-24 flex gap-4 rounded-2xl px-6 py-5 sm:gap-5 sm:px-8 sm:py-6">
+          <span class="accent-bg w-1 shrink-0 self-stretch rounded-full" aria-hidden="true" />
+          <div>
+            <p class="text-lg font-medium sm:text-xl">{banner.title}</p>
+            {banner.detail && (
+              <p class="mt-2 text-sm leading-relaxed text-(--color-muted)">
+                {banner.detail}{' '}
+                {banner.link && (
+                  <a
+                    href={banner.link.href}
+                    {...(isExternal(banner.link.href) ? { target: '_blank', rel: 'noopener' } : {})}
+                    class="underline underline-offset-4 hover:text-(--color-fg)"
+                  >
+                    {banner.link.label}
+                  </a>
+                )}
+              </p>
+            )}
+          </div>
+        </div>
+      )
+    }
+  </div>
+</Base>

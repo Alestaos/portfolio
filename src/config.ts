@@ -29,8 +29,8 @@ export const socials = [
 
 export const nav = [
   { label: 'Games & XR', href: '/games' },
-  { label: 'Marketing', href: '/work#writing' },
-  { label: 'Design', href: '/work#design' },
+  { label: 'Marketing', href: '/marketing' },
+  { label: 'Design', href: '/design' },
   { label: 'Results', href: '/results' },
   { label: 'Archive', href: '/design/deviantart-era' },
   { label: 'About', href: '/about' },

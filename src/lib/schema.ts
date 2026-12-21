@@ -130,7 +130,7 @@ export function caseStudySchema(entry: WorkEntry, imagePath: string) {
     breadcrumbs([
       { name: 'Home', path: '/' },
       { name: 'Work', path: '/work' },
-      { name: discipline.label, path: collection === 'games' ? '/games' : `/work#${collection}` },
+      { name: discipline.label, path: discipline.href },
       ...(archived ? [{ name: archive.seoTitle, path: archive.href }] : []),
       { name: data.title, path },
     ]),

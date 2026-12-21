@@ -55,6 +55,171 @@
       "route": "/games/sqt-elearning-prototypes",
       "redirect": "/games/sqt-clause-detective",
       "statusCode": 301
+    },
+    {
+      "route": "/writing",
+      "redirect": "/marketing",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-a5-flyer",
+      "redirect": "/marketing/beara-beara-a5-flyer",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-cafe-partnerships",
+      "redirect": "/marketing/beara-beara-cafe-partnerships",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-customer-reviews",
+      "redirect": "/marketing/beara-beara-customer-reviews",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-hotel-partnerships",
+      "redirect": "/marketing/beara-beara-hotel-partnerships",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-linkedin-newspaper",
+      "redirect": "/marketing/beara-beara-linkedin-newspaper",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-meet-the-grace",
+      "redirect": "/marketing/beara-beara-meet-the-grace",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-tommy-meta",
+      "redirect": "/marketing/beara-beara-tommy-meta",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/beara-beara-trustpilot",
+      "redirect": "/marketing/beara-beara-trustpilot",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/expert-outdoor-living",
+      "redirect": "/marketing/expert-outdoor-living",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-black-friday-headphones",
+      "redirect": "/marketing/flemings-black-friday-headphones",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-elf-on-the-shelf",
+      "redirect": "/marketing/flemings-elf-on-the-shelf",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-evening-of-christmas",
+      "redirect": "/marketing/flemings-evening-of-christmas",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-nike-break-your-barriers",
+      "redirect": "/marketing/flemings-nike-break-your-barriers",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-pocket-money-paradise",
+      "redirect": "/marketing/flemings-pocket-money-paradise",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-product-videos",
+      "redirect": "/marketing/flemings-product-videos",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/flemings-spring-fashion",
+      "redirect": "/marketing/flemings-spring-fashion",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/marks-and-spencer-athlone",
+      "redirect": "/marketing/marks-and-spencer-athlone",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/mersus-jordan-murphy-spotlight",
+      "redirect": "/marketing/mersus-jordan-murphy-spotlight",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/mersus-organic-social",
+      "redirect": "/marketing/mersus-organic-social",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/mersus-video-content",
+      "redirect": "/marketing/mersus-video-content",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/mersus-vr-benefits-infographic",
+      "redirect": "/marketing/mersus-vr-benefits-infographic",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/sqt-iso-transition-email",
+      "redirect": "/marketing/sqt-iso-transition-email",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/sqt-life-sciences-2027-emails",
+      "redirect": "/marketing/sqt-life-sciences-2027-emails",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/sqt-process-validation-lunch-and-learn",
+      "redirect": "/marketing/sqt-process-validation-lunch-and-learn",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/supervalu-social-videos",
+      "redirect": "/marketing/supervalu-social-videos",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/supervalu-valentines-day-all-the-way",
+      "redirect": "/marketing/supervalu-valentines-day-all-the-way",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/toymaster-check-it-fits",
+      "redirect": "/marketing/toymaster-check-it-fits",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/toymaster-disney-descendants",
+      "redirect": "/marketing/toymaster-disney-descendants",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/toymaster-kimmon-takeover",
+      "redirect": "/marketing/toymaster-kimmon-takeover",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/toymaster-rolly-toys",
+      "redirect": "/marketing/toymaster-rolly-toys",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/toymaster-santa-day",
+      "redirect": "/marketing/toymaster-santa-day",
+      "statusCode": 301
+    },
+    {
+      "route": "/writing/toymaster-social-videos",
+      "redirect": "/marketing/toymaster-social-videos",
+      "statusCode": 301
     }
   ],
   "mimeTypes": {

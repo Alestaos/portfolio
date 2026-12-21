@@ -34,7 +34,7 @@ export const disciplines = {
     label: 'Marketing',
     blurb: 'Campaigns, social content and video for retail, lifestyle and tech brands.',
     accent: 'var(--color-writing)',
-    href: '/writing',
+    href: '/marketing',
     note: "I've created a lot of video content for brands that isn't hosted here. If you'd like to see more of my video editing, get in touch and I'll send links to the videos live on the brands' TikTok and Instagram channels.",
     banner: {
       title: 'Finalist, Best Student — Digital Media Awards Ireland 2025',

@@ -175,6 +175,11 @@ const sections = [
               entries={section.entries}
               emptyMessage={`${section.label} case studies are being written up.`}
             />
+            <p class="mt-8">
+              <a href={section.href} class="accent-text text-sm font-medium hover:underline">
+                Open the {section.label} page <span aria-hidden="true">&rarr;</span>
+              </a>
+            </p>
             {'banner' in section && (
               <div
                 data-reveal

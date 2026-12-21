@@ -1,0 +1,56 @@
+---
+/** /design: the graphic design portfolio on its own indexable page. DeviantArt Era pieces stay on their archive page. */
+import DisciplinePage, { type Group } from '../../components/DisciplinePage.astro';
+import { disciplines, getWork } from '../../lib/collections';
+
+const entries = await getWork('design');
+const client = (e: (typeof entries)[number]) => ('client' in e.data ? e.data.client : '');
+
+// First match wins.
+const kinds = [
+  {
+    id: 'coursework',
+    title: 'Coursework',
+    blurb: 'Projects from my UCD Graphic Design diploma and degree.',
+    test: (c: string) => /UCD|degree project/i.test(c),
+  },
+  {
+    id: 'personal',
+    title: 'Personal projects & concepts',
+    blurb: 'Vector art, photo manipulation and brand concepts made for myself.',
+    test: (c: string) => /Personal project|concept/i.test(c),
+  },
+];
+
+const used = new Set<string>();
+const byKind = kinds.map(({ test, ...g }) => {
+  const list = entries.filter((e) => !used.has(e.id) && test(client(e)));
+  list.forEach((e) => used.add(e.id));
+  return { ...g, entries: list };
+});
+const groups: Group[] = [
+  {
+    id: 'client-work',
+    title: 'Client & in-house work',
+    blurb: "Brand guidelines, print, social graphics, web mockups and certificates for the companies I've worked with.",
+    entries: entries.filter((e) => !used.has(e.id)),
+  },
+  ...byKind,
+];
+
+const { banner } = disciplines.design;
+---
+
+<DisciplinePage
+  discipline="design"
+  eyebrow="Design"
+  title="Graphic Design Portfolio"
+  description="Stuart May's graphic design portfolio: brand identity, print, social graphics, web mockups and photo manipulation, plus early work from the DeviantArt Era."
+  intro="Identity, print, web and photo-manipulation work, from client and in-house briefs to coursework from my UCD Graphic Design diploma and degree, plus a few personal experiments. My earliest work, made as Neo Android, has its own archive."
+  groups={groups}
+  links={[
+    { label: 'Explore the DeviantArt Era', href: '/design/deviantart-era' },
+    { label: 'Get in touch', href: '/about#contact' },
+  ]}
+  banner={{ title: banner.title, detail: banner.detail, link: { label: banner.linkLabel ?? 'Read more', href: banner.href } }}
+/>

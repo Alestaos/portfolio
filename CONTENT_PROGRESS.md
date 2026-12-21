@@ -13,6 +13,14 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Discipline landing pages + /marketing URLs** (2026-12-21): /games, /marketing and /design are
+  indexable landing pages built on `src/components/DisciplinePage.astro` (CollectionPage + ItemList,
+  grouped sections, the first entry as share image). The nav and breadcrumbs point to them, and /work links
+  each section to its page. **Marketing case studies moved from /writing/<slug> to /marketing/<slug>**
+  (Stuart's call). The content collection is still `writing` (src/content/writing), but its href is
+  `/marketing` and pages live in src/pages/marketing. Every old /writing URL has a 301 in
+  staticwebapp.config.json; new posts don't need one. /design groups: client & in-house (default),
+  coursework (UCD / degree project), personal & concepts. /marketing groups by employer, in the same order as marketingEras.
 - **Games-first positioning + /games** (2026-12-21): Stuart is leaving marketing for game design / XR.
   Site title, hero, About ("Where I'm heading" paragraph, kept soft because SQT can see it), Now card
   and llms.txt lead with games. New indexable `/games` page ("Game Design & XR Portfolio", CollectionPage +
