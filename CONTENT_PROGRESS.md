@@ -13,6 +13,13 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **Games-first positioning + /games** (2026-12-21): Stuart is leaving marketing for game design / XR.
+  Site title, hero, About ("Where I'm heading" paragraph, kept soft because SQT can see it), Now card
+  and llms.txt lead with games. New indexable `/games` page ("Game Design & XR Portfolio", CollectionPage +
+  ItemList) groups the games collection by rules in `src/pages/games/index.astro` (playable / XR &
+  narrative / 3D & animation / interactive learning / music; first match wins). Nav, hero button,
+  breadcrumbs and llms.txt point to /games. Playable games (itchUrl, or an engine matching
+  Unreal/Unity/C#) are `VideoGame` in JSON-LD; Person knowsAbout leads with game skills.
 - **SEO/AEO refresh** (2026-12-21): identity now matches the SQT role everywhere (site title and
   description, Person JSON-LD jobTitle + worksFor SQT Training, llms.txt intro, About meta). The MSc is
   "MSc in Computing (Games & XR)" everywhere (it was "MSc Game Development & XR" on About and the Now card).

@@ -1,0 +1,129 @@
+---
+/**
+ * /games: the games & XR portfolio on its own indexable page, the link to send studios.
+ * /work#games is an anchor Google can't rank, so this page owns "game design / XR" searches.
+ * Entries keep the Games & XR order from getWork and are grouped by kind, by the rules below.
+ */
+import Base from '../../layouts/Base.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import ProjectGrid from '../../components/ProjectGrid.astro';
+import { getWork, hrefFor, type WorkEntry } from '../../lib/collections';
+import { pageSchema } from '../../lib/schema';
+import { site, socials } from '../../config';
+
+const entries = (await getWork('games')) as Extract<WorkEntry, { collection: 'games' }>[];
+const engine = (e: (typeof entries)[number]) => e.data.engine ?? '';
+
+// First matching group wins.
+const groups = [
+  {
+    id: 'playable',
+    title: 'Playable games',
+    blurb: 'Games built in Unreal Engine 5 and C#, with builds on itch.io where they exist.',
+    test: (e: (typeof entries)[number]) => !!e.data.itchUrl || /Unreal|Unity|C#/.test(engine(e)),
+  },
+  {
+    id: 'xr-narrative',
+    title: 'XR & narrative design',
+    blurb: 'VR training and branching-dialogue concepts, storyboarded shot by shot and cut into animatics.',
+    test: (e: (typeof entries)[number]) => /storyboard|animatic/i.test(engine(e)),
+  },
+  {
+    id: '3d-animation',
+    title: '3D & animation',
+    blurb: 'Modelling, materials, lighting and keyframe animation in Blender.',
+    test: (e: (typeof entries)[number]) => /Blender/i.test(engine(e)),
+  },
+  {
+    id: 'interactive-learning',
+    title: 'Interactive learning prototypes',
+    blurb: 'Browser-based training games and lessons, built as SCORM packages for a learning platform.',
+    test: (e: (typeof entries)[number]) => /SCORM|JavaScript/i.test(engine(e)),
+  },
+  {
+    id: 'music',
+    title: 'Music for games',
+    blurb: 'Theme songs and soundtrack pieces for my own game concepts.',
+    test: () => true,
+  },
+];
+
+const used = new Set<string>();
+const sections = groups
+  .map(({ test, ...group }) => {
+    const list = entries.filter((e) => !used.has(e.id) && test(e));
+    list.forEach((e) => used.add(e.id));
+    return { ...group, entries: list };
+  })
+  .filter((s) => s.entries.length);
+
+const itch = socials.find((s) => s.label === 'itch.io');
+const title = 'Game Design & XR Portfolio';
+const description =
+  "Stuart May's game design and XR portfolio: Unreal Engine 5 games, a C# RPG, VR and narrative design concepts, Blender animation and interactive prototypes.";
+const abs = (path: string) => new URL(path, site.url).href;
+const itemList = {
+  '@type': 'ItemList',
+  '@id': abs('/games#list'),
+  name: title,
+  itemListElement: entries.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(hrefFor(e)), name: e.data.title })),
+};
+---
+
+<Base {title} {description} schema={[...pageSchema(title, '/games', description, 'CollectionPage'), itemList]}>
+  <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28" data-discipline="games">
+    <header class="mb-16 max-w-3xl" data-intro>
+      <p class="accent-text text-xs font-medium uppercase tracking-[0.16em]">Games &amp; XR</p>
+      <h1 class="mt-3 text-4xl sm:text-5xl">{title}</h1>
+      <p class="mt-5 text-lg leading-relaxed text-(--color-muted)">
+        I'm studying for an MSc in Computing (Games &amp; XR) and moving into game design and XR
+        development. This is that work: playable games in Unreal Engine 5 and C#, VR and narrative
+        design concepts, Blender animation and interactive prototypes, each written up with how it
+        was made and what I learned.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        {
+          itch && (
+            <a
+              href={itch.href}
+              target="_blank"
+              rel="noopener"
+              class="glass rounded-full px-5 py-2.5 text-sm font-medium transition-colors hover:bg-white/10"
+            >
+              Play my games on itch.io <span aria-hidden="true">↗</span>
+            </a>
+          )
+        }
+        <a
+          href="/about#contact"
+          class="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium transition-colors hover:border-white/40 hover:bg-white/5"
+        >
+          Get in touch <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <nav aria-label="Jump to a section" class="mt-8 flex flex-wrap gap-2">
+        {
+          sections.map((s) => (
+            <a
+              href={`#${s.id}`}
+              class="rounded-full border border-white/12 px-4 py-2 text-sm text-(--color-muted) transition-colors hover:border-white/25 hover:text-(--color-fg)"
+            >
+              {s.title}
+            </a>
+          ))
+        }
+      </nav>
+    </header>
+
+    <div class="flex flex-col gap-24">
+      {
+        sections.map((s) => (
+          <section id={s.id} aria-labelledby={`${s.id}-heading`} class="scroll-mt-28">
+            <SectionHeading id={`${s.id}-heading`} eyebrow="Games & XR" title={s.title} blurb={s.blurb} discipline="games" />
+            <ProjectGrid entries={s.entries} />
+          </section>
+        ))
+      }
+    </div>
+  </div>
+</Base>

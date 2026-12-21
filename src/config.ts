@@ -28,7 +28,7 @@ export const socials = [
 ] as const;
 
 export const nav = [
-  { label: 'Games & XR', href: '/work#games' },
+  { label: 'Games & XR', href: '/games' },
   { label: 'Marketing', href: '/work#writing' },
   { label: 'Design', href: '/work#design' },
   { label: 'Results', href: '/results' },

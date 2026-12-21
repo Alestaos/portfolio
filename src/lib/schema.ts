@@ -25,6 +25,17 @@ export const person = {
   description: site.description,
   sameAs: socials.map((s) => s.href),
   knowsAbout: [
+    'Game design',
+    'Narrative design',
+    'Extended reality (XR)',
+    'Virtual reality (VR) training design',
+    'Unreal Engine',
+    'C++',
+    'C#',
+    'Unity',
+    'Blender',
+    '3D animation',
+    'Storyboarding',
     'Digital marketing',
     'Social media marketing',
     'Paid social advertising',
@@ -42,14 +53,7 @@ export const person = {
     'Adobe Photoshop',
     'Adobe Illustrator',
     'Google Analytics 4',
-    'Blender',
-    '3D animation',
-    'Storyboarding',
-    'Unity',
-    'Unreal Engine',
-    'C#',
     'Game development',
-    'Extended reality (XR)',
   ],
 };
 
@@ -86,9 +90,24 @@ export function caseStudySchema(entry: WorkEntry, imagePath: string) {
   const tools = 'tools' in data ? data.tools : [];
   const archived = 'archive' in data && !!data.archive;
 
+  // Playable games are VideoGames (a CreativeWork and a SoftwareApplication); everything else stays a CreativeWork.
+  const engine = 'engine' in data ? (data.engine ?? '') : '';
+  const itchUrl = 'itchUrl' in data ? data.itchUrl : undefined;
+  const platforms = 'platforms' in data ? data.platforms : [];
+  const isGame = collection === 'games' && (!!itchUrl || /Unreal|Unity|C#/.test(engine));
+  const game = isGame
+    ? {
+        applicationCategory: 'Game',
+        ...(platforms.length ? { gamePlatform: platforms, operatingSystem: platforms.join(', ') } : {}),
+        ...(engine ? { runtimePlatform: engine } : {}),
+        ...(itchUrl ? { sameAs: itchUrl, installUrl: itchUrl } : {}),
+      }
+    : {};
+
   return [
     {
-      '@type': 'CreativeWork',
+      '@type': isGame ? 'VideoGame' : 'CreativeWork',
+      ...game,
       '@id': abs(`${path}#work`),
       name: data.title,
       headline: data.title,
@@ -111,7 +130,7 @@ export function caseStudySchema(entry: WorkEntry, imagePath: string) {
     breadcrumbs([
       { name: 'Home', path: '/' },
       { name: 'Work', path: '/work' },
-      { name: discipline.label, path: `/work#${collection}` },
+      { name: discipline.label, path: collection === 'games' ? '/games' : `/work#${collection}` },
       ...(archived ? [{ name: archive.seoTitle, path: archive.href }] : []),
       { name: data.title, path },
     ]),
