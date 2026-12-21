@@ -12,7 +12,8 @@ type Props = { entry: CollectionEntry<'writing'> };
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { client, role, year, channels, results, externalUrl } = entry.data;
+const { client, role, year, channels, externalUrl, hideResults } = entry.data;
+const results = hideResults ? [] : entry.data.results;
 
 const meta = [
   { label: 'Client', value: client },

@@ -2,8 +2,8 @@
  * Campaign and channel results shown on /results.
  *
  * Every figure comes from platform analytics (GA4, Meta, LinkedIn, Klaviyo,
- * Google Business Profile, TikTok, YouTube) as reported in Stuart's own
- * performance reports and LinkedIn write-ups. Where a later LinkedIn post
+ * ActiveCampaign, Google Business Profile, TikTok, YouTube) as reported in
+ * Stuart's own performance reports and LinkedIn write-ups. Where a later LinkedIn post
  * updated a number from an earlier report, the later figure is used.
  * Percentages only for revenue — never absolute revenue amounts.
  *
@@ -20,6 +20,8 @@ export type ResultStat = {
   context: string;
   /** Optional link to the related case study. */
   href?: string;
+  /** Kept in the data but not shown anywhere on the site (e.g. awaiting sign-off). */
+  hidden?: boolean;
 };
 
 export type ResultGroup = {
@@ -31,6 +33,59 @@ export type ResultGroup = {
 };
 
 export const resultGroups: ResultGroup[] = [
+  {
+    id: 'sqt-training',
+    org: 'SQT Training',
+    role: 'Multimedia Content Developer',
+    period: 'November 2026 – present',
+    sections: [
+      {
+        // Tiles marked hidden are the MedTech and Pharma 2027 figures (and totals that include
+        // them), held back until Stuart says they can go live (2026-12-21).
+        title: 'Email campaigns',
+        stats: [
+          {
+            value: '26.43%',
+            hidden: true,
+            label: 'Unique open rate across three campaigns',
+            context: '4,768 emails, ISO, MedTech and Pharma sends, Nov–Dec 2026 (ActiveCampaign)',
+          },
+          {
+            value: '8.56%',
+            hidden: true,
+            label: 'Unique click rate across three campaigns',
+            context: '408 unique clickers; 32.38% click-to-open rate',
+          },
+          {
+            value: '12.83%',
+            hidden: true,
+            label: 'Unique click rate, Pharma 2027 email',
+            context: '30.56% unique open rate and 41.99% click-to-open; first two days of sending, 16–17 Dec 2026 (preliminary)',
+            href: '/writing/sqt-life-sciences-2027-emails',
+          },
+          {
+            value: '29.90%',
+            hidden: true,
+            label: 'Unique open rate, MedTech 2027 email',
+            context: '7.51% unique click rate, 14 Dec 2026',
+            href: '/writing/sqt-life-sciences-2027-emails',
+          },
+          {
+            value: '28.21%',
+            label: 'Click-to-open rate, ISO transition email',
+            context: '77 unique clickers from 1,503 emails, sent 26 Nov 2026',
+            href: '/writing/sqt-iso-transition-email',
+          },
+          {
+            value: '0.21%',
+            hidden: true,
+            label: 'Unsubscribe rate across three campaigns',
+            context: '10 unsubscribes from 4,768 emails',
+          },
+        ],
+      },
+    ],
+  },
   {
     id: 'beara-beara',
     org: 'Beara Beara',
@@ -322,3 +377,13 @@ export const resultGroups: ResultGroup[] = [
     ],
   },
 ];
+
+/** The groups as shown on the site: hidden stats removed, then any empty sections or groups. */
+export const visibleResultGroups: ResultGroup[] = resultGroups
+  .map((group) => ({
+    ...group,
+    sections: group.sections
+      .map((section) => ({ ...section, stats: section.stats.filter((stat) => !stat.hidden) }))
+      .filter((section) => section.stats.length),
+  }))
+  .filter((group) => group.sections.length);

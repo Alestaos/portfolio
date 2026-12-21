@@ -6,7 +6,7 @@
 import type { APIRoute } from 'astro';
 import { site, socials } from '../config';
 import { archive, getAllWork, getArchive, disciplines, hrefFor } from '../lib/collections';
-import { resultGroups } from '../data/results';
+import { visibleResultGroups as resultGroups } from '../data/results';
 
 const abs = (path: string) => new URL(path, site.url).href;
 

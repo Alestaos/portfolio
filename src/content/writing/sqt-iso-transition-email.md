@@ -7,6 +7,7 @@ coverAlt: "Top of the SQT email: the SQT Training logo above a dark green hero r
 client: "SQT Training"
 role: "Multimedia Content Developer"
 channels: ["Email"]
+results: ["28.21% click-to-open rate", "77 unique clickers from 1,503 emails"]
 tags: ["Email marketing", "HTML email", "B2B", "Training", "Campaign"]
 featured: false
 order: -10

@@ -13,6 +13,21 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **SQT emails, Lunch & Learn and Results** (2026-12-21): from `Downloads\Untitled_Message.zip`.
+  Added `writing/sqt-life-sciences-2027-emails` (MedTech + Pharma 2027 emails in one post,
+  rendered from Stuart's HTML in Edge; merge tags filled as "Hi there" + SQT's address; the intro
+  "Course Management Team" link is `#FFFFFF` in his source, so the screenshots show it in teal
+  #176B79; ask Stuart if the sent version was white) and `writing/sqt-process-validation-lunch-and-learn`
+  (made 100% by Stuart in Photoshop; channels Social + Email assumed). /results now leads with an
+  SQT Training group built from the "SQT Email Campaign Results, December 2026 V6" deck. The deck itself is
+  internal and never goes on the site. Rates use emails sent, so MedTech is 29.90% / 7.51% (the
+  deck's MedTech slide uses delivered: 30.59% / 7.68%). Left out: the GA4 slides (5.91% email
+  engagement is diagnostic, and the deck warns about automated link scans), the ICH Q9 click count
+  (same warning), Bernie and the internal measurement plan. Pharma figures are preliminary (16–17 Dec).
+  **Hidden for now (Stuart, 2026-12-21):** the MedTech/Pharma figures and the three-campaign totals
+  have `hidden: true` in results.ts (filtered by `visibleResultGroups`, also used by llms.txt), and the
+  emails post has `hideResults: true` with its Results section kept as frontmatter comments. Only the
+  ISO tile shows. Un-hide when he says SQT is happy.
 - **Now card + Latest carousel** (2026-12-13): /work has a "Now" card beside the intro (role,
   MSc, Get in touch), set in the `now` object at the top of `src/pages/work/index.astro`. Its picture
   is a CSS-only carousel of Stuart's hand-picked five (`now.latest`): Beta, SQT ISO email, SQT slide
