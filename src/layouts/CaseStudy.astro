@@ -36,6 +36,19 @@ const vimeoSrc = (clip: { id: string; hash?: string }) =>
 // Archive originals are shown at their real size, never cropped or upscaled,
 // so the 2000s pixels look the way they did.
 const archive = 'archive' in entry.data ? entry.data.archive : undefined;
+
+// Search results cut descriptions at about 160 characters. Long summaries use their first
+// sentence, or are cut at a word, for the meta tag only; the page shows the full summary.
+const metaDescription = (text: string, max = 160) => {
+  if (text.length <= max) return text;
+  let whole = '';
+  for (const sentence of text.match(/.+?[.!?]+(?=\s|$)/g) ?? []) {
+    if ((whole + sentence).trim().length > max) break;
+    whole += sentence;
+  }
+  if (whole.trim().length >= 70) return whole.trim();
+  return text.slice(0, max).replace(/\s+\S*$/, '').replace(/[\s,;:—–-]+$/, '') + '…';
+};
 const back = archive
   ? { href: archiveMeta.href, label: archiveMeta.title }
   : { href: '/work', label: 'All work' };
@@ -46,10 +59,11 @@ const nativeWidths = (img: { width: number }, sizes: number[]) => [
 ---
 
 <Base
-  title={title}
-  description={summary}
+  title={archive ? `${title} — ${archiveMeta.title}` : title}
+  description={metaDescription(summary)}
   type="article"
   image={cover.src}
+  imageAlt={coverAlt}
   schema={caseStudySchema(entry, cover.src)}
 >
   <article class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-24" data-discipline={collection}>

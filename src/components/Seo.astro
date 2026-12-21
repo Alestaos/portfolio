@@ -6,6 +6,8 @@ interface Props {
   description?: string;
   /** Absolute or root-relative URL to the share image. */
   image?: string;
+  /** Describes the share image for screen readers and social previews. */
+  imageAlt?: string;
   type?: 'website' | 'article';
   noindex?: boolean;
 }
@@ -14,6 +16,7 @@ const {
   title,
   description = site.description,
   image = '/og-default.png',
+  imageAlt = `${site.name}: digital marketing, design and XR portfolio`,
   type = 'website',
   noindex = false,
 } = Astro.props;
@@ -34,6 +37,7 @@ const fullTitle = title === site.title ? title : `${title} — ${site.name}`;
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={ogImage} />
+<meta property="og:image:alt" content={imageAlt} />
 <meta property="og:site_name" content={site.name} />
 <meta property="og:locale" content={site.locale} />
 
@@ -41,3 +45,4 @@ const fullTitle = title === site.title ? title : `${title} — ${site.name}`;
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImage} />
+<meta name="twitter:image:alt" content={imageAlt} />

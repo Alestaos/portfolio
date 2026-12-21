@@ -13,6 +13,15 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **SEO/AEO refresh** (2026-12-21): identity now matches the SQT role everywhere (site title and
+  description, Person JSON-LD jobTitle + worksFor SQT Training, llms.txt intro, About meta). The MSc is
+  "MSc in Computing (Games & XR)" everywhere (it was "MSc Game Development & XR" on About and the Now card).
+  itch.io added to socials, so sameAs, llms.txt and the footer include it. og:image:alt / twitter:image:alt
+  on every page (coverAlt for case studies). CaseStudy trims meta descriptions over 160 chars to whole
+  sentences, or cuts at a word, without touching the summary on the page. Archive titles carry "The
+  DeviantArt Era", and the archive page shares its first highlight. **Still to do (needs Stuart):** confirm
+  Google Search Console and Bing Webmaster Tools are set up for alestaos.com and the sitemap is submitted;
+  a web search found no pages from the domain.
 - **CA3 Contraption previz** (2026-12-21): `games/blender-overengineered-cup-of-tea`, Blender CA3(a)
   for 3D Animation Pipeline, submitted 19 Dec (grade unknown). Source: OneDrive `Masters/CA3 Blender`
   (Previz.mp4 + CA3 Journal Stuart.pdf). Video on Blob at `videos/blender-overengineered-cup-of-tea/01.mp4`,

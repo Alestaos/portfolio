@@ -6,6 +6,8 @@ import { archive, getArchive } from '../../lib/collections';
 import { pageSchema } from '../../lib/schema';
 
 const entries = await getArchive();
+// The first highlight doubles as the page's share image.
+const lead = entries[0];
 const files = entries.reduce((n, entry) => n + entry.data.archive!.files.length, 0);
 
 const sections = archive.categories.map((category) => ({
@@ -18,6 +20,8 @@ const sections = archive.categories.map((category) => ({
 <Base
   title={archive.seoTitle}
   description={archive.description}
+  image={lead?.data.cover.src}
+  imageAlt={lead?.data.coverAlt}
   schema={pageSchema(archive.seoTitle, archive.href, archive.description, 'CollectionPage')}
 >
   <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28" data-discipline="design">

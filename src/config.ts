@@ -6,10 +6,10 @@ export const site = {
   name: 'Stuart May',
   url: 'https://alestaos.com',
   /** Used as the <title> suffix and in structured data. */
-  title: 'Stuart May — Digital Marketer & Designer',
+  title: 'Stuart May — Digital Marketing, Design & XR Portfolio',
   tagline: 'Digital marketing, graphic design, and 3D & XR work.',
   description:
-    'Stuart May, digital marketing executive and designer: campaigns, social and video for retail, lifestyle and tech brands, plus graphic design and 3D work.',
+    'Stuart May, multimedia content developer and digital marketer in Ireland: email, social and video campaigns, graphic design, and Blender, games and XR work.',
   locale: 'en_GB',
   /**
    * Web3Forms access key for the contact form. Messages are delivered to the
@@ -23,8 +23,7 @@ export const site = {
 
 export const socials = [
   { label: 'GitHub', href: 'https://github.com/Alestaos' },
-  // TODO: replace with your real itch.io and LinkedIn handles.
-  //{ label: 'itch.io', href: 'https://alestaos.itch.io' },
+  { label: 'itch.io', href: 'https://alestaos.itch.io' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/stuartmay90' },
 ] as const;
 
