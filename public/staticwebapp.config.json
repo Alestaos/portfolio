@@ -42,6 +42,16 @@
       }
     },
     {
+      "route": "/index",
+      "redirect": "/",
+      "statusCode": 301
+    },
+    {
+      "route": "/index.html",
+      "redirect": "/",
+      "statusCode": 301
+    },
+    {
       "route": "/games/sqt-elearning-prototypes",
       "redirect": "/games/sqt-clause-detective",
       "statusCode": 301
