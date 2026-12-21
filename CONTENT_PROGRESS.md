@@ -13,6 +13,15 @@ build passes `npm run build && npm run check` with 0 errors and 0 warnings. The 
 https://alestaos.com (Azure SWA Free, auto-deploys from `main`).
 
 ### Open items / likely next steps
+- **CA3 Contraption previz** (2026-12-21): `games/blender-overengineered-cup-of-tea`, Blender CA3(a)
+  for 3D Animation Pipeline, submitted 19 Dec (grade unknown). Source: OneDrive `Masters/CA3 Blender`
+  (Previz.mp4 + CA3 Journal Stuart.pdf). Video on Blob at `videos/blender-overengineered-cup-of-tea/01.mp4`,
+  stills are previz frames. **The journal names what the cartons held (personal health): never
+  mention it; the site says "empty cartons".** The reference footage, storyboard, animatic and
+  storyboard illustrations are not used (the footage shows the cartons; who drew the storyboard
+  panels is unconfirmed). Credits: partner (concept, filming), ChatGPT (footage review, Blender
+  troubleshooting, process notes), from the journal. Update for CA3B (textures, bottle label,
+  setting) in January.
 - **SQT emails, Lunch & Learn and Results** (2026-12-21): from `Downloads\Untitled_Message.zip`.
   Added `writing/sqt-life-sciences-2027-emails` (MedTech + Pharma 2027 emails in one post,
   rendered from Stuart's HTML in Edge; merge tags filled as "Hi there" + SQT's address; the intro
