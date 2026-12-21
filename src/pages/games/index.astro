@@ -35,11 +35,16 @@ const kinds = [
 ];
 
 const used = new Set<string>();
-const groups: Group[] = kinds.map(({ test, ...g }) => {
+const matched: Group[] = kinds.map(({ test, ...g }) => {
   const list = entries.filter((e) => !used.has(e.id) && test(e));
   list.forEach((e) => used.add(e.id));
   return { ...g, entries: list };
 });
+
+// Display order is separate from matching order (Music is the catch-all, so it matches last).
+// Stuart's order: 3D & animation before the prototypes, XR & narrative design at the bottom.
+const displayOrder = ['playable', '3d-animation', 'interactive-learning', 'music', 'xr-narrative'];
+const groups = displayOrder.map((id) => matched.find((g) => g.id === id)!);
 
 const itch = socials.find((s) => s.label === 'itch.io');
 ---
